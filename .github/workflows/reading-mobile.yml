@@ -1,0 +1,22 @@
+name: Reading and navigation regression
+on:
+  push:
+    branches: [feat/reading-navigation, main]
+    paths: ['assets/reading*', 'assets/pathway-nav*', '*.html', 'scripts/*reading*.cjs', '.github/workflows/reading-mobile.yml']
+  pull_request:
+    paths: ['assets/reading*', 'assets/pathway-nav*', '*.html', 'scripts/*reading*.cjs', '.github/workflows/reading-mobile.yml']
+permissions:
+  contents: read
+jobs:
+  mobile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/audit-reading.cjs
+      - run: npm install --no-save --package-lock=false playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node scripts/test-reading-mobile.cjs
