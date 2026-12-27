@@ -1,72 +1,118 @@
-# Reading library
-Each of the existing 35 teaching blocks has one reading lesson; the original publishers host the texts. This is complementary to the Grade 7 classics collection and existing reading sections in course lessons. The 175 questions, 35 language lessons, glossary explanations and writing prompts are original. Scores and drafts use the separate `wep:reading:v1:` local-storage namespace; no login is required. Grades 1–3 are designed for adult-guided oral or shared reading. Later texts include stretch material and reading scopes, and learners may split longer readings across sessions. Questions assess the indicated selection, not an entire anthology. Source pages were checked on 27 December 2026; third-party availability can change. 
+# Reading sources and progression
 
-- Grade 1 · Block 1 · [My day](https://learnenglishkids.britishcouncil.org/read-write/writing-practice/level-1-writing/my-day) — British Council LearnEnglish Kids.
+105 readings across 35 blocks; every block has Guided, Core and Stretch versions. Each has five objective questions (gist, two details, vocabulary and grammar), three vocabulary terms, a grammar explanation and an open-ended response. Levels describe the intended classroom task, not formal CEFR scoring of source texts. Grades 1–3 use adult-supported reading; the progression emphasises inference, evaluation and argument in later years. Original texts remain on publishers’ sites. Links can change externally.
 
-- Grade 2 · Block 1 · [The Lion and the Mouse](https://read.gov/aesop/007) — Library of Congress · Aesop.
-
-- Grade 3 · Block 1 · [Birthday on the farm](https://learnenglishkids.britishcouncil.org/read-write/reading-practice/level-1-reading/birthday-farm) — British Council LearnEnglish Kids.
-
-- Grade 4 · Block 1 · [Red Fox](https://kids.nationalgeographic.com/animals/mammals/facts/red-fox) — National Geographic Kids.
-
-- Grade 5 · Block 1 · [Daedalus](https://www.worldhistory.org/Daedalus/) — World History Encyclopedia.
-
-- Grade 6 · Block 1 · [A message to a new friend](https://learnenglish.britishcouncil.org/free-resources/reading/a2/message-new-friend) — British Council LearnEnglish.
-
-- Grade 6 · Block 2 · [Jane Goodall's story](https://janegoodall.org/jane-goodalls-story/) — Jane Goodall Institute.
-
-- Grade 6 · Block 3 · [Water cycle](https://www.usgs.gov/special-topics/water-science-school/water-cycle) — U.S. Geological Survey.
-
-- Grade 6 · Block 4 · [What is a black hole?](https://spaceplace.nasa.gov/black-holes/en/) — NASA Space Place.
-
-- Grade 7 · Block 1 · [Emperor Penguin](https://kids.nationalgeographic.com/animals/birds/facts/emperor-penguin) — National Geographic Kids.
-
-- Grade 7 · Block 2 · [Happiness](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/happiness-b1) — British Council LearnEnglish Teens.
-
-- Grade 7 · Block 3 · [The Swing](https://poets.org/poem/swing) — Academy of American Poets · Robert Louis Stevenson.
-
-- Grade 7 · Block 4 · [The Happy Prince](https://www.gutenberg.org/files/902/902-h/902-h.htm) — Project Gutenberg · Oscar Wilde.
-
-- Grade 7 · Block 5 · [The Man and the Lion](https://read.gov/aesop/107.html) — Library of Congress · Aesop.
-
-- Grade 7 · Block 6 · [Sixty-Five Amazing Galileo Facts](https://science.nasa.gov/missions/galileo/sixty-five-amazing-galileo-facts/#:~:text=Galileo%20Galilei%20was%20an%20Italian) — NASA Science.
-
-- Grade 7 · Block 7 · [A Bird came down the Walk](https://poets.org/poem/bird-came-down-walk-328) — Academy of American Poets · Emily Dickinson.
-
-- Grade 8 · Block 1 · [Social media influencers](https://learnenglish.britishcouncil.org/free-resources/reading/b1/social-media-influencers) — British Council LearnEnglish.
-
-- Grade 8 · Block 2 · [Sonnet 18](https://poets.org/poem/shall-i-compare-thee-summers-day-sonnet-18) — Academy of American Poets · William Shakespeare.
-
-- Grade 8 · Block 3 · [Malala's story](https://malala.org/malalas-story/) — Malala Fund.
-
-- Grade 8 · Block 4 · [Child Labour in the British Industrial Revolution](https://www.worldhistory.org/article/2216/child-labour-in-the-british-industrial-revolution/) — World History Encyclopedia.
-
-- Grade 8 · Block 5 · [The Open Window](https://www.gutenberg.org/cache/epub/269/pg269-images.html#:~:text=THE%20OPEN%20WINDOW) — Project Gutenberg · Saki.
-
-- Grade 8 · Block 6 · [How to spot fake news](https://learnenglish.britishcouncil.org/free-resources/reading/b1/how-spot-fake-news) — British Council LearnEnglish.
-
-- Grade 8 · Block 7 · [Romeo and Juliet · Act 2, scene 2](https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/read/2/2/) — Folger Shakespeare Library.
-
-- Grade 8 · Block 8 · [Where's Roxy?](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/wheres-roxy-b1) — British Council LearnEnglish Teens.
-
-- Grade 8 · Block 9 · [Critically analyzing information sources: tips](https://guides.library.cornell.edu/critically_analyzing/tips) — Cornell University Library.
-
-- Grade 9 · Block 1 · [True Beauty](https://learnenglish.britishcouncil.org/free-resources/general/story-zone/b2-c1/true-beauty-b2/c1) — British Council LearnEnglish.
-
-- Grade 9 · Block 2 · [An opinion essay](https://learnenglish.britishcouncil.org/free-resources/writing/b2/opinion-essay) — British Council LearnEnglish.
-
-- Grade 9 · Block 3 · [Ozymandias](https://poets.org/poem/ozymandias) — Academy of American Poets · Percy Bysshe Shelley.
-
-- Grade 9 · Block 4 · [Frankenstein · Letter 1](https://www.gutenberg.org/files/84/84-h/84-h.htm#:~:text=Letter%201) — Project Gutenberg · Mary Shelley.
-
-- Grade 9 · Block 5 · [A Midsummer Night's Dream · Act 3, scene 1](https://www.folger.edu/explore/shakespeares-works/a-midsummer-nights-dream/read/3/1/) — Folger Shakespeare Library.
-
-- Grade 9 · Block 6 · [The sharing economy](https://learnenglish.britishcouncil.org/free-resources/reading/b2/sharing-economy) — British Council LearnEnglish.
-
-- Grade 9 · Block 7 · [NASA reveals Webb telescope's first images](https://science.nasa.gov/blogs/webb/2022/07/13/nasa-reveals-webb-telescopes-first-images-of-unseen-universe/) — NASA Science.
-
-- Grade 9 · Block 8 · [What is biodiversity?](https://www.worldwildlife.org/resources/explainers/what-is-biodiversity/) — World Wildlife Fund.
-
-- Grade 9 · Block 9 · [The Necklace](https://www.gutenberg.org/cache/epub/12758/pg12758-images.html#:~:text=THE%20NECKLACE) — Project Gutenberg · Guy de Maupassant.
-
-- Grade 9 · Block 10 · [Quoting, paraphrasing and summarizing](https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html) — Purdue Online Writing Lab.
+## Grade 1
+- Block 1 · Guided (Shared reading): [School lunch menu](https://learnenglishkids.britishcouncil.org/read-write/reading-practice/level-1-reading/school-lunch-menu) — British Council Kids. Point to Monday and Friday only; an adult reads the food words aloud.
+- Block 1 · Core (Shared reading): [My day](https://learnenglishkids.britishcouncil.org/read-write/writing-practice/level-1-writing/my-day) — British Council LearnEnglish Kids. Guided · read the daily routine with an adult; point, mime and repeat.
+- Block 1 · Stretch (Early word recognition): [Toys are toys](https://learnenglishkids.britishcouncil.org/read-write/reading-practice/level-1-reading/toys-are-toys) — British Council Kids. Listen to both short toy descriptions. Match the objects to Tom and Clara.
+## Grade 2
+- Block 1 · Guided (Shared reading): [The Crow and the Pitcher](https://read.gov/aesop/012.html) — Library of Congress · Aesop. Adult reads aloud; act out the crow dropping stones. Use the picture to retell the problem.
+- Block 1 · Core (Early word recognition): [The Lion and the Mouse](https://read.gov/aesop/007) — Library of Congress · Aesop. Guided · hear the fable, then look at the pictures and read familiar words together.
+- Block 1 · Stretch (Supported retelling): [The Hare and the Tortoise](https://read.gov/aesop/025.html) — Library of Congress · Aesop. Read with an adult, then tell who wins and why.
+## Grade 3
+- Block 1 · Guided (Early A1): [Birthday on the farm](https://learnenglishkids.britishcouncil.org/read-write/reading-practice/level-1-reading/birthday-farm) — British Council LearnEnglish Kids. Guided · read the short story with pictures and revisit the farm words.
+- Block 1 · Core (A1): [How to tidy your bedroom](https://learnenglishkids.britishcouncil.org/read-write/reading-practice/level-1-reading/how-tidy-your-bedroom) — British Council Kids. Read steps 1–7. Point to the objects and act out the instructions.
+- Block 1 · Stretch (A1): [Growing a plant](https://learnenglishkids.britishcouncil.org/read-write/reading-practice/level-1-reading/growing-plant) — British Council Kids. Read the sunflower steps 1–7 and make a picture sequence; a teacher can help with new words.
+## Grade 4
+- Block 1 · Guided (A1): [Red Fox](https://kids.nationalgeographic.com/animals/mammals/facts/red-fox) — National Geographic Kids. Read the short animal profile. Look for appearance, behaviour and habitat.
+- Block 1 · Core (A1+): [African elephant](https://kids.nationalgeographic.com/animals/mammals/facts/african-elephant) — National Geographic Kids. Read the trunk introduction and drinking/cooling paragraphs; examine the photograph.
+- Block 1 · Stretch (A1–A2): [Snow leopard](https://kids.nationalgeographic.com/animals/mammals/facts/snow-leopard) — National Geographic Kids. Read the habitat and amazing body parts paragraphs. Use the image to connect each feature to its purpose.
+## Grade 5
+- Block 1 · Guided (A1+): [Hercules and the Wagoner](https://read.gov/aesop/038.html) — Library of Congress · Aesop. Read the short myth-related fable and retell the sequence.
+- Block 1 · Core (A2): [Mercury and the Woodman](https://read.gov/aesop/102.html) — Library of Congress · Aesop. Read the full fable. Follow the two woodmen's different choices.
+- Block 1 · Stretch (A2): [Daedalus](https://www.worldhistory.org/Daedalus/) — World History Encyclopedia. Read the introduction and the part about Daedalus and Icarus escaping Crete; optional adult guidance.
+## Grade 6
+- Block 1 · Guided (A2): [A message to a new friend](https://learnenglish.britishcouncil.org/free-resources/reading/a2/message-new-friend) — British Council LearnEnglish. A2 · read the whole message, scanning for places, plans and a request.
+- Block 1 · Core (A2): [An email from a friend](https://learnenglish.britishcouncil.org/free-resources/reading/a2/email-friend) — British Council LearnEnglish. A2 · read Gregor's message to Samia. Identify the invitation and directions.
+- Block 1 · Stretch (A2+): [Study skills tips](https://learnenglish.britishcouncil.org/free-resources/reading/a2/study-skills-tips) — British Council LearnEnglish. A2 · read the introduction and first six tips; group ideas by purpose.
+- Block 2 · Guided (A2): [Who was Katherine Johnson?](https://www.nasa.gov/learning-resources/for-kids-and-students/who-was-katherine-johnson/) — NASA. Read the early life and college sections before the NASA work section; note stages of her life.
+- Block 2 · Core (A2): [Jane Goodall's story](https://janegoodall.org/jane-goodalls-story/) — Jane Goodall Institute. Read the early-life and Gombe research passages, then the account of the institute.
+- Block 2 · Stretch (A2+): [Mary W. Jackson](https://www.nasa.gov/history/mary-w-jackson/) — NASA History. Read the first five biographical paragraphs through her promotion in 1958. Discuss historical barriers with a teacher.
+- Block 3 · Guided (A2): [Water cycle](https://www.usgs.gov/special-topics/water-science-school/water-cycle) — U.S. Geological Survey. Read the introductory explanation of water storage and movement, then evaporation and precipitation.
+- Block 3 · Core (A2): [How do hurricanes form?](https://spaceplace.nasa.gov/hurricanes/en/) — NASA Space Place. Read the formation section through the description of the eye; study the diagram for cause and effect.
+- Block 3 · Stretch (A2+): [Glaciers and icecaps](https://www.usgs.gov/water-science-school/science/glaciers-and-icecaps) — U.S. Geological Survey. Read the opening and first section about how glaciers form and flow. Do not read the entire long page.
+- Block 4 · Guided (A2): [What is an asteroid?](https://spaceplace.nasa.gov/asteroid/en/) — NASA Space Place. Read the short answer and the sections on origin and shapes.
+- Block 4 · Core (A2): [What is a comet?](https://spaceplace.nasa.gov/comets/en/) — NASA Space Place. Read the short explanation and the section about comet tails. Compare the dust and ion tails.
+- Block 4 · Stretch (A2+): [What is a black hole?](https://spaceplace.nasa.gov/black-holes/en/) — NASA Space Place. Read the introductory definition and the explanation of how stellar black holes form.
+## Grade 7
+- Block 1 · Guided (A2+): [Sea otter](https://kids.nationalgeographic.com/animals/mammals/facts/sea-otter) — National Geographic Kids. Read the habitat and fur paragraphs. Describe observed features before interpreting their functions.
+- Block 1 · Core (A2–B1): [Emperor Penguin](https://kids.nationalgeographic.com/animals/birds/facts/emperor-penguin) — National Geographic Kids. Read the animal profile, especially the breeding and chick-care paragraphs.
+- Block 1 · Stretch (B1): [Polar bear](https://kids.nationalgeographic.com/animals/mammals/facts/polar-bear) — National Geographic Kids. Read habitat, feeding, swimming and cub-care paragraphs. Trace the relationship between sea ice and hunting.
+- Block 2 · Guided (A2+): [The Milkmaid and Her Pail](https://read.gov/aesop/109.html) — Library of Congress · Aesop. Read the fable and identify the imagined plans and what actually happens.
+- Block 2 · Core (A2–B1): [Happiness](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/happiness-b1) — British Council LearnEnglish. B1 · read the discussion of pleasure and purpose and the examples.
+- Block 2 · Stretch (B1): [Cheat!](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/cheat-b1) — British Council Teens. B1 · read the story, focusing on the two exams and Mo's uncertainty. Discuss the distinction between evidence and assumptions.
+- Block 3 · Guided (A2+): [Rain](https://en.wikisource.org/wiki/A_Child's_Garden_of_Verses/Rain) — Wikisource · Robert Louis Stevenson. Read the four-line poem aloud twice. Notice how repetition and place create a picture.
+- Block 3 · Core (A2–B1): [The Swing](https://poets.org/poem/swing) — Academy of American Poets · Robert Louis Stevenson. Read the entire poem twice, noticing movement and images.
+- Block 3 · Stretch (B1): [The Wind](https://en.wikisource.org/wiki/A_Child's_Garden_of_Verses/The_Wind) — Wikisource · Robert Louis Stevenson. Read all three stanzas. Notice what the speaker observes and what is imagined.
+- Block 4 · Guided (A2+): [A walk in the forest](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/walk-forest-b1) — British Council Teens. B1 · read the complete story. Track Grace's first encounters with the boy and the change in her understanding.
+- Block 4 · Core (A2–B1): [The Selfish Giant](https://www.gutenberg.org/files/902/902-h/902-h.htm#:~:text=THE%20SELFISH%20GIANT) — Project Gutenberg · Oscar Wilde. Open the named story in the anthology (use its contents or Find). Read until the Giant makes the garden open to children again.
+- Block 4 · Stretch (B1): [The Happy Prince](https://www.gutenberg.org/files/902/902-h/902-h.htm) — Project Gutenberg · Oscar Wilde. Read the opening of The Happy Prince, from the statue's description to the swallow discovering why the Prince cries.
+- Block 5 · Guided (A2+): [The Fox and the Crow](https://read.gov/aesop/027.html) — Library of Congress · Aesop. Read the whole fable. Distinguish the Fox's actual aim from what he says.
+- Block 5 · Core (A2–B1): [The Man and the Lion](https://read.gov/aesop/107.html) — Library of Congress · Aesop. Read the complete short fable and compare the two viewpoints.
+- Block 5 · Stretch (B1): [Graffiti and street art](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/graffiti-street-art-b1) — British Council Teens. B1 · read the historical sections and the discussion of art versus vandalism. Compare the reasons given.
+- Block 6 · Guided (A2+): [Encyclopedia entry: Taj Mahal](https://learnenglish.britishcouncil.org/free-resources/reading/b1/encyclopedia-entry) — British Council LearnEnglish. B1 · read the opening, appearance and construction sections. Distinguish measured facts from a reported historical estimate.
+- Block 6 · Core (A2–B1): [Sixty-Five Amazing Galileo Facts](https://science.nasa.gov/missions/galileo/sixty-five-amazing-galileo-facts/#:~:text=Galileo%20Galilei%20was%20an%20Italian) — NASA Science. Find in page: Galileo Galilei was an Italian. Read that paragraph about the astronomer and the next fact about the spacecraft.
+- Block 6 · Stretch (B1): [What is the James Webb Space Telescope?](https://spaceplace.nasa.gov/james-webb-space-telescope/en/) — NASA Space Place. Read the introduction and the facts about its size and infrared observations. Separate the evidence tool from what it enables scientists to study.
+- Block 7 · Guided (A2+): [The Fox and the Stork](https://read.gov/aesop/016.html) — Library of Congress · Aesop. Read the two meals and notice how a change of container reverses the situation.
+- Block 7 · Core (A2–B1): [The Land of Counterpane](https://en.wikisource.org/wiki/A_Child's_Garden_of_Verses/The_Land_of_Counterpane) — Wikisource · Robert Louis Stevenson. Read the whole poem. Compare the child's actual bedroom with the imaginary landscape.
+- Block 7 · Stretch (B1): [A Bird came down the Walk](https://poets.org/poem/bird-came-down-walk-328) — Academy of American Poets · Emily Dickinson. Read the whole poem aloud; mark what the bird does and what the speaker imagines.
+## Grade 8
+- Block 1 · Guided (B1): [LA skaters: an interview](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/la-skaters-interview-b1) — British Council Teens. B1 · read the interview, especially the origins and types of skating. Consider how interests help people express identity.
+- Block 1 · Core (B1+): [Social media influencers](https://learnenglish.britishcouncil.org/free-resources/reading/b1/social-media-influencers) — British Council LearnEnglish. B1 · read the explanatory article, considering how online identities are shaped; no social account is needed.
+- Block 1 · Stretch (B1–B2): [Digital habits across generations](https://learnenglish.britishcouncil.org/free-resources/reading/b1/digital-habits-across-generations) — British Council LearnEnglish. B1 · read the article as a snapshot of changing habits, not current statistics. Compare Sheila and Chloe.
+- Block 2 · Guided (B1): [Hope is the thing with feathers](https://poets.org/poem/hope-thing-feathers-254) — Academy of American Poets · Emily Dickinson. Read the whole poem. Identify its sustained bird metaphor and its weather imagery.
+- Block 2 · Core (B1+): [A Red, Red Rose](https://poets.org/poem/red-red-rose) — Academy of American Poets · Robert Burns. Read all four stanzas; notice Scots forms, repetition, simile and the vow in the final stanza.
+- Block 2 · Stretch (B1–B2): [Sonnet 18](https://poets.org/poem/shall-i-compare-thee-summers-day-sonnet-18) — Academy of American Poets · William Shakespeare. Read the full sonnet twice: first for the comparison, then for how it changes.
+- Block 3 · Guided (B1): [Amazing adventurers](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/amazing-adventurers-b1) — British Council Teens. B1 · read the introduction and Ed Stafford's Amazon journey. Use the headings to locate another adventurer if desired.
+- Block 3 · Core (B1+): [Malala's story](https://malala.org/malalas-story/) — Malala Fund. Read the early-life and education campaign sections and the Nobel Prize passage. The biography refers to hardship and violence; focus on education and advocacy.
+- Block 3 · Stretch (B1–B2): [Who was Sally Ride?](https://www.nasa.gov/learning-resources/for-kids-and-students/who-was-sally-ride/) — NASA. Read the career sections from education to her spaceflights and later work. Distinguish milestones from lasting impact.
+- Block 4 · Guided (B1): [French Revolution](https://www.worldhistory.org/French_Revolution/) — World History Encyclopedia. Read the first three main article paragraphs (1789–1799, origins and Estates-General). Focus on causes and institutions, not later violence.
+- Block 4 · Core (B1+): [The 19th Amendment](https://www.nps.gov/subjects/womenshistory/19th-amendment.htm) — U.S. National Park Service. Read the two introductory paragraphs. Discuss the long movement and the distinction between legal change and practical access.
+- Block 4 · Stretch (B1–B2): [Child Labour in the British Industrial Revolution](https://www.worldhistory.org/article/2216/child-labour-in-the-british-industrial-revolution/) — World History Encyclopedia. Read the first three paragraphs, on work, schooling and early laws. Historical hardship is discussed; teacher support is welcome.
+- Block 5 · Guided (B1): [Rumpelstiltskin: a modern retelling](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/rumpelstiltskin-modern-retelling-b1) — British Council Teens. B1 · read the full retelling. Trace the original fairy-tale pattern in the modern setting.
+- Block 5 · Core (B1+): [The Open Window](https://www.gutenberg.org/cache/epub/269/pg269-images.html#:~:text=THE%20OPEN%20WINDOW) — Project Gutenberg · Saki. In Beasts and Super-Beasts, use Find in page for THE OPEN WINDOW; read only that story to the next heading.
+- Block 5 · Stretch (B1–B2): [The Gift of the Magi](https://americanliterature.com/author/o-henry/short-story/the-gift-of-the-magi) — American Literature · O. Henry. Read the full public-domain story. Notice the two gifts and the irony that connects them.
+- Block 6 · Guided (B1): [A travel guide](https://learnenglish.britishcouncil.org/free-resources/reading/b1/travel-guide) — British Council LearnEnglish. B1 · read the sections on where to stay and how to get around Bangkok. Treat travel information as an example, not live advice.
+- Block 6 · Core (B1+): [How to spot fake news](https://learnenglish.britishcouncil.org/free-resources/reading/b1/how-spot-fake-news) — British Council LearnEnglish. B1 · read the article's checks for sources, images and unusual claims.
+- Block 6 · Stretch (B1–B2): [Robot teachers](https://learnenglish.britishcouncil.org/free-resources/reading/b1/robot-teachers) — British Council LearnEnglish. B1 · read the article as a discussion of predictions and limitations; do not treat a forecast as an established fact.
+- Block 7 · Guided (B1): [Twelfth Night · Act 1, scene 2](https://www.folger.edu/explore/shakespeares-works/twelfth-night/read/1/2/) — Folger Shakespeare Library. Read the synopsis and Viola's opening scene. Use the summary to support the original dialogue.
+- Block 7 · Core (B1+): [Romeo and Juliet · Act 2, scene 2](https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/read/2/2/) — Folger Shakespeare Library. Read the scene synopsis and the opening dialogue, especially the sun and name imagery.
+- Block 7 · Stretch (B1–B2): [The Tempest · Act 1, scene 2](https://www.folger.edu/explore/shakespeares-works/the-tempest/read/1/2/) — Folger Shakespeare Library. Read the synopsis and opening exchange between Miranda and Prospero. Focus on the storm, family history and differing attitudes to power.
+- Block 8 · Guided (B1): [Where's Roxy?](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/wheres-roxy-b1) — British Council LearnEnglish. B1 · read the whole story; trace the missing pet problem and resolution.
+- Block 8 · Core (B1+): [Guess what?](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/guess-what-b1) — British Council Teens. B1 · read Tom's dated blog entries and the science-fair episode. Contains bullying and speech differences; focus on voice and narrative viewpoint.
+- Block 8 · Stretch (B1–B2): [Mystery train](https://learnenglishteens.britishcouncil.org/study-break/reading-zone/b1-graded-reading/mystery-train-b1) — British Council Teens. B1 · read the suspense story, especially the opening and Claire's encounter with the unexpected train. Fictional danger: never walk on railway tracks.
+- Block 9 · Guided (B1): [What is a primary source?](https://guides.library.cornell.edu/sources/) — Cornell University Library. Read the definition and disciplinary examples. Distinguish what counts as firsthand evidence for different research questions.
+- Block 9 · Core (B1+): [Critically analyzing information sources: tips](https://guides.library.cornell.edu/critically_analyzing/tips) — Cornell University Library. Read the short Thoughts on Evaluating Sources section; note author, publisher, date and supporting references.
+- Block 9 · Stretch (B1–B2): [Evaluating bibliographic citations](https://owl.purdue.edu/owl/research_and_citation/conducting_research/evaluating_sources_of_information/evaluating_bibliographic_citations.html) — Purdue OWL. Read the opening guidance about citation details and the first library/catalog example. Consider relevance, type and timeliness.
+## Grade 9
+- Block 1 · Guided (B1+): [Star Wars and the hero myth](https://learnenglish.britishcouncil.org/free-resources/reading/b2/star-wars-hero-myth) — British Council LearnEnglish. Read the introduction and the stages of the hero journey. Focus on the article's explanation of a recurring story structure.
+- Block 1 · Core (B2): [A short story extract](https://learnenglish.britishcouncil.org/free-resources/reading/b2/short-story-extract) — British Council LearnEnglish. Read the extract about Sam and Carter. Notice setting, the conversation and what is implied rather than said directly.
+- Block 1 · Stretch (B2+): [True Beauty](https://learnenglish.britishcouncil.org/free-resources/general/story-zone/b2-c1/true-beauty-b2/c1) — British Council LearnEnglish. B2–C1 stretch · read the short story; focus on the app, Steph's choices and the garden episode. Themes include social pressure and body image.
+- Block 2 · Guided (B1+): [Cultural expectations and leadership](https://learnenglish.britishcouncil.org/free-resources/reading/b2/cultural-expectations-leadership) — British Council LearnEnglish. Read Gabriela's account and the discussion of different leadership expectations. Avoid generalising one example to an entire culture.
+- Block 2 · Core (B2): [An opinion essay](https://learnenglish.britishcouncil.org/free-resources/writing/b2/opinion-essay) — British Council LearnEnglish. B2 · read the model essay about the internet and remembering information. Compare the argument and counterargument.
+- Block 2 · Stretch (B2+): [Work–life balance](https://learnenglish.britishcouncil.org/free-resources/reading/b2/work-life-balance) — British Council LearnEnglish. Read the four personal accounts and compare the practical trade-offs each person describes.
+- Block 3 · Guided (B1+): [I Wandered Lonely as a Cloud](https://poets.org/poem/i-wandered-lonely-cloud) — William Wordsworth · Academy of American Poets. Read the complete poem. Trace the change between the outdoor scene and the final recollection.
+- Block 3 · Core (B2): [Ozymandias](https://poets.org/poem/ozymandias) — Academy of American Poets · Percy Bysshe Shelley. Read the entire poem and compare the inscription with the surrounding landscape.
+- Block 3 · Stretch (B2+): [To Autumn](https://poets.org/poem/autumn) — John Keats · Academy of American Poets. Read all three stanzas. Compare the images of ripening, rest and the sounds of the closing stanza.
+- Block 4 · Guided (B1+): [Great Expectations · Chapter I](https://www.gutenberg.org/files/1400/1400-h/1400-h.htm) — Charles Dickens · Project Gutenberg. Use the contents to open Chapter I; read the first eight paragraphs, from Pip's name to his first encounter on the marshes.
+- Block 4 · Core (B2): [Frankenstein · Letter 1](https://www.gutenberg.org/files/84/84-h/84-h.htm#:~:text=Letter%201) — Project Gutenberg · Mary Shelley. Read Letter 1 only, from the opening correspondence to the signature; consider the explorer's aspirations.
+- Block 4 · Stretch (B2+): [Pride and Prejudice · Chapter I](https://www.gutenberg.org/files/1342/1342-h/1342-h.htm) — Jane Austen · Project Gutenberg. Open Chapter I from the contents and read the full conversation between Mr and Mrs Bennet.
+- Block 5 · Guided (B1+): [Much Ado About Nothing · Act 2, Scene 3](https://www.folger.edu/explore/shakespeares-works/much-ado-about-nothing/read/2/3/) — William Shakespeare · Folger Shakespeare Library. Read the scene synopsis and the staged conversation Benedick overhears, then notice his response.
+- Block 5 · Core (B2): [A Midsummer Night's Dream · Act 3, scene 1](https://www.folger.edu/explore/shakespeares-works/a-midsummer-nights-dream/read/3/1/) — Folger Shakespeare Library. Read the scene synopsis and the rehearsal through Bottom's transformation; use the synopsis to support Shakespeare's language.
+- Block 5 · Stretch (B2+): [Macbeth · Act 1, Scene 7](https://www.folger.edu/explore/shakespeares-works/macbeth/read/1/7/) — William Shakespeare · Folger Shakespeare Library. Read the synopsis and Macbeth's opening soliloquy. Examine his moral reasoning, not the physical details of violence.
+- Block 6 · Guided (B1+): [Millennials in the workplace](https://learnenglish.britishcouncil.org/free-resources/reading/b2/millennials-workplace) — British Council LearnEnglish. Read the report and its recommendations. Treat the surveys as findings reported by the article, not universal or current facts.
+- Block 6 · Core (B2): [The sharing economy](https://learnenglish.britishcouncil.org/free-resources/reading/b2/sharing-economy) — British Council LearnEnglish. B2 · read the article, noting examples, benefits and concerns.
+- Block 6 · Stretch (B2+): [The Buy Nothing movement](https://learnenglish.britishcouncil.org/free-resources/reading/b2/buy-nothing-movement) — British Council LearnEnglish. Read the discussion of excessive consumption and the response of the Buy Nothing movement. Distinguish donations from preventing waste.
+- Block 7 · Guided (B1+): [Perseverance collects its first Mars rock sample](https://www.nasa.gov/news-release/nasas-perseverance-rover-collects-first-mars-rock-sample/) — NASA. Read the lead and following paragraphs about the sample and plans reported at the time. Identify what was accomplished versus what was hoped for.
+- Block 7 · Core (B2): [NASA reveals Webb telescope's first images](https://science.nasa.gov/blogs/webb/2022/07/13/nasa-reveals-webb-telescopes-first-images-of-unseen-universe/) — NASA Science. Read the 13 July 2022 release; identify the lead and supporting facts. Its relative date language belongs to 2022.
+- Block 7 · Stretch (B2+): [Seven standards of quality journalism](https://newslit.org/news-and-research/seven-standards-quality-journalism/) — News Literacy Project. Read the introduction and the seven standards. Consider the difference between a professional requirement and an editorial judgment.
+- Block 8 · Guided (B1+): [A Plastic Ocean · film review](https://learnenglish.britishcouncil.org/free-resources/reading/b2/plastic-ocean-film-review?page=3) — British Council LearnEnglish. Read the review text, not the film. Focus on the problem introduced and the proposed responses, rather than the gap-fill activity.
+- Block 8 · Core (B2): [What is biodiversity?](https://www.worldwildlife.org/resources/explainers/what-is-biodiversity/) — World Wildlife Fund. Read the explanation of biodiversity, its contributions to life and the consequences of its decline.
+- Block 8 · Stretch (B2+): [Preventing wasted food at home](https://www.epa.gov/recycle/preventing-wasted-food-home) — United States Environmental Protection Agency. Read the benefits and the planning, shopping and storage advice. Evaluate prevention rather than simply disposal.
+- Block 9 · Guided (B1+): [The Necklace](https://www.gutenberg.org/cache/epub/12758/pg12758-images.html#:~:text=THE%20NECKLACE) — Project Gutenberg · Guy de Maupassant. Find in page for THE NECKLACE; read the short story to its end, not the rest of the anthology.
+- Block 9 · Core (B2): [After Twenty Years](https://americanliterature.com/author/o-henry/short-story/after-twenty-years) — O. Henry · American Literature. Read the complete short story. Track what readers learn before and after the final note.
+- Block 9 · Stretch (B2+): [A Pair of Silk Stockings](https://americanliterature.com/author/kate-chopin/short-story/a-pair-of-silk-stockings) — Kate Chopin · American Literature. Read the whole story; follow the change from Mrs Sommers's intentions to her experience of the afternoon and the final streetcar ride.
+- Block 10 · Guided (B1+): [Paraphrasing](https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/paraphrasing.html) — Purdue Online Writing Lab. Read the explanation and the six steps for effective paraphrasing. Practise on a short paragraph from a permitted classroom source.
+- Block 10 · Core (B2): [Quoting, paraphrasing and summarizing](https://owl.purdue.edu/owl/research_and_citation/using_research/quoting_paraphrasing_and_summarizing/index.html) — Purdue Online Writing Lab. Read the definitions and the explanation of when to quote, paraphrase or summarize.
+- Block 10 · Stretch (B2+): [Thesis statements](https://writingcenter.unc.edu/tips-and-tools/thesis-statements/) — University of North Carolina Writing Center. Read the introduction, the section defining a thesis and the guidance on checking and revising one.
