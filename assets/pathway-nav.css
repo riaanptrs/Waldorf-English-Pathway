@@ -1,0 +1,16 @@
+/* Shared, touch-friendly pathways and reading shortcuts. */
+.wep-quick-nav{position:sticky;top:0;z-index:20;background:#fbf8f0;border-block:1px solid var(--line,#d8d1c2);display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:5px 12px;box-shadow:0 3px 8px #2638320c}
+.wep-quick-nav a,.wep-jump a,.wep-block-tools a,.wep-reading-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:7px 13px;border-radius:9px;font-size:14px;font-weight:700;color:var(--moss-dark,#304d3d);text-decoration:none;overflow-wrap:anywhere}
+.wep-quick-nav a:hover,.wep-jump a:hover,.wep-block-tools a:hover{background:#e6ede2;text-decoration:underline}
+.wep-quick-nav a[aria-current=page],.wep-jump a[aria-current=true]{background:var(--moss-dark,#304d3d);color:white}
+.wep-jump{max-width:1136px;margin:14px auto;padding:0 24px}
+.wep-jump strong{display:block;font-size:14px;margin-bottom:6px}
+.wep-jump-links{display:flex;flex-wrap:wrap;gap:5px}
+.wep-jump a{background:#fffdf8;border:1px solid var(--line,#d8d1c2)}
+.wep-block-tools{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 14px;align-items:center}
+.wep-block-tools a{background:#e7efe4;border:1px solid #b5c6b1}
+.wep-block-tools a:first-child{background:#304d3d;color:#fff}
+.wep-block-tools a:last-child:not(:first-child){background:#fffdf8;color:#304d3d}
+[id^=unit-],[id^=grade-],[id^=listen-g],#grade-picker,#listening-practice,#wep-lesson-start,#quick-access{scroll-margin-top:76px}
+.wep-quick-nav a:focus-visible,.wep-jump a:focus-visible,.wep-block-tools a:focus-visible{outline:3px solid #c96f55;outline-offset:2px}
+@media(max-width:500px){.wep-quick-nav{padding:3px 6px;gap:2px}.wep-quick-nav a{padding:7px 9px;font-size:13px}.wep-jump{padding:0 14px;margin:12px auto}.wep-jump a{padding:9px 11px;font-size:13px}.wep-block-tools a{justify-content:flex-start}.wep-block-tools{gap:5px}.wep-jump.wep-unit-jump .wep-jump-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.wep-jump.wep-unit-jump a{text-align:left;justify-content:flex-start;line-height:1.3}}
