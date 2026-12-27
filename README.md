@@ -4,7 +4,7 @@ A self-paced, Waldorf-inspired English programme for Brazilian learners.
 
 ## Current focus
 
-**Grade 7** is the pilot course. It adapts Waldorf language arts for English as a foreign language (EFL), for learners around ages 12-13. **Lower Grades** now include an overview for Grades 1-6 plus actual lesson outlines for Grades 1-6, growing from oral foundations into written practice. **Grade 6** also has its own bridge course page for paragraph, grammar, biography, observation, and report-writing work. A **Grade 8** course map is planned around Jamie York's Grade 8 mathematics themes, using number systems, growth, proportions, mensuration, stereometry, and loci as contexts for English explanation and writing.
+**Grade 7** is the pilot course. It adapts Waldorf language arts for English as a foreign language (EFL), for learners around ages 12-13. **Lower Grades** now include an overview for Grades 1-6 plus actual lesson outlines for Grades 1-6, growing from oral foundations into written practice. **Grade 6** also has its own bridge course page for paragraph, grammar, biography, observation, and report-writing work. **Grade 8** now offers 54 interactive English language and literature lessons, from identity and poetry to biography, drama, creative writing and research. Mathematics belongs in the separate Waldorf Math Pathway.
 
 The course is designed for independent study, with bilingual support, practical writing guidance, and progress tracking. The site will use GitHub Pages for the public learning experience and Supabase's free tier for learner accounts and saved progress.
 
@@ -45,20 +45,11 @@ The 40-practice pilot moves from concrete observation to formal literary and fac
 
 The final portfolio brings together descriptive, poetic, narrative, analytical, and factual work. The Grade 7 source curriculum is the main organising context; BNCC-compatible skills such as summaries, biographies, chronology, source awareness, and connected writing are woven in only where they strengthen the English learning.
 
-## Grade 8 plan
+## Grade 8: Finding Your Voice
 
-The planned Grade 8 pathway keeps the same reinforcement pattern while moving into clearer reasoning and technical explanation:
+The nine-unit course moves from identity, poetry and biography to social change, short stories, grammar, Shakespeare, creative writing and independent research. All 54 lessons share a bilingual glossary, reading, optional browser speech, interactive checks, speaking and writing, model responses and local progress.
 
-1. Number systems, algorithms, binary, hexadecimal, and codes
-2. Percents, growth, graphs, and responsible claims
-3. Ratios, rates, proportions, and problem-solving reports
-4. Measurement, unit conversions, dimensional analysis, and density
-5. Algebraic structure and worked-example explanations
-6. Mensuration: area, volume, surface area, and Pythagorean calculations
-7. Stereometry, Platonic and Archimedean solids, orthogonal views, loci, and conic sections
-8. Research, algorithm writing, presentation, and final portfolio reflection
-
-The Grade 8 map is based on Jamie York Press curriculum overviews for Grade 8 mathematics, but all learner-facing English materials should be original.
+See [Grade 8 course map](content/grade-8/course-map.md). For mathematics, use [Waldorf Math Pathway](https://riaanptrs.github.io/waldorf-math-pathway/#practice).
 
 ## Repository structure
 
@@ -70,12 +61,12 @@ The Grade 8 map is based on Jamie York Press curriculum overviews for Grade 8 ma
 │   │   ├── course-map.md
 │   │   └── units/
 │   ├── lower-grades/       # overview for Grades 1-6
-│   └── grade-8/            # planned Jamie York-aligned Grade 8 course map
+│   └── grade-8/            # active Grade 8 English course map
 ├── index.html              # public website home page
 ├── grade-6.html            # Grade 6 bridge course map and released lessons
 ├── lower-lessons.html      # actual Grade 1-6 lower-grade lesson outlines
 ├── grade-7.html            # active Grade 7 course page
-├── grade-8.html            # planned Grade 8 course page
+├── grade-8.html            # active Grade 8 course page
 ├── lesson-look-closely.html # first interactive Grade 7 lesson
 ├── assets/                 # shared CSS and browser-based lesson interactions
 └── README.md
@@ -92,7 +83,7 @@ See [the site and curriculum architecture](docs/site-architecture.md) for the ex
 5. Grade 7 Unit 2: Wishes & Choices
 6. Account and progress tracking with Supabase
 7. Remaining Grade 7 units
-8. Grade 8 course map
+8. Grade 8 English course and interactive lessons
 9. Lower Grades practice, beginning with Grade 1-6 lesson outlines and a Grade 4 literacy bridge
 10. Additional grades, one complete course at a time
 
