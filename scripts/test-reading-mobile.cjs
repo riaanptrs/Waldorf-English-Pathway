@@ -21,7 +21,7 @@ async function run(label,engine,profile,base){
  await page.locator('.wep-quick-nav').getByRole('link',{name:'Reading',exact:true}).tap();
  await page.waitForURL('**/reading.html');assert.equal(await page.locator('[data-reading-grade]:visible').count(),1);
  for(let g=1;g<=9;g++){
-  await page.locator('[data-grade-select="'+g+'"]').tap();await page.waitForURL('**/reading.html#grade-'+g);
+  await page.locator('.v2-library-picker select').first().selectOption(String(g));await page.waitForURL('**/reading.html#grade-'+g);
   assert.equal(await page.locator('[data-reading-grade]:visible').count(),1);
   assert.equal(await page.locator('[data-reading-grade="'+g+'"] .wep-read-card:visible').count(),3);
  }
@@ -64,8 +64,8 @@ async function run(label,engine,profile,base){
  assert.equal(await page.locator('input[name="reading-q0"]:checked').inputValue(),String((first.questions[0].answer+1)%3));
  assert.match(await page.locator('#reading-feedback-0').innerText(),/Correct answer:/);
  // Direct course -> block -> reading and listening anchors, plus lesson routing.
- await page.goto(base+'grade-9.html');await page.locator('.wep-unit-jump a[href="#unit-8"]').tap();
- assert.ok(await page.locator('#unit-8').isVisible());await page.locator('#unit-8 a[href="reading.html#read-g9-b8"]').tap();
+ await page.goto(base+'grade-9.html');await page.locator('.v2-block-choice select').selectOption('8');
+ assert.ok(await page.locator('#unit-8').isVisible());await page.locator('#unit-8 a[href="reading.html#read-g9-b8"]').first().tap();
  await page.waitForURL('**/reading.html#read-g9-b8');
  assert.equal(await page.locator('.wep-read-card:visible').count(),3);
  await page.locator('a.button[href="reading-practice.html#r9-8"]').tap();await page.waitForURL('**/reading-practice.html#r9-8');
@@ -83,3 +83,4 @@ server.listen(0,'127.0.0.1',async()=>{
  try{if(process.env.READING_DEVICE!=='iphone')await run('Android Chrome',chromium,devices['Pixel 7'],base);if(process.env.READING_DEVICE!=='android')await run('iPhone Safari',webkit,devices['iPhone 13'],base);}
  catch(e){console.error(e);process.exitCode=1;}finally{server.close();}
 });
+

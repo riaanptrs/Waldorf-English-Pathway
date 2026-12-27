@@ -31,11 +31,12 @@ async function run(name,engine,profile,base){
  });
  try{
   await page.goto(base+'index.html');
-  const shortcut=page.locator('.wep-mobile-listening-link');assert.ok(await shortcut.isVisible(),name+' header shortcut hidden');
+  const shortcut=page.locator('.wep-quick-nav').getByRole('link',{name:'Listening',exact:true});assert.ok(await shortcut.isVisible(),name+' header shortcut hidden');
   await shortcut.tap();await page.waitForURL('**/listening.html');
   assert.equal(await page.locator('[data-listening-id]').count(),70);
   const dialog=page.locator('#wep-listening-dialog');
   for(const item of items){
+   await page.goto(base+'listening.html#listen-g'+item.grade+'-b'+item.block);
    await page.locator('[data-listening-id="'+item.id+'"]').tap();
    assert.ok(await isVisible(dialog),item.id+' dialog not visible');
    const geometry=await dialog.evaluate(e=>({width:e.getBoundingClientRect().width,height:e.getBoundingClientRect().height,viewport:window.innerWidth,scroll:e.scrollHeight,client:e.clientHeight}));
@@ -61,6 +62,7 @@ async function run(name,engine,profile,base){
   // Simulate a same-tab media visit, returning even when the originating page
   // is reconstructed rather than retained in the back/forward cache.
   const item=items[0];
+  await page.goto(base+'listening.html#listen-g'+item.grade+'-b'+item.block);
   await page.locator('[data-listening-id="'+item.id+'"]').tap();
   await dialog.locator('input[name="wep-listen-q0"][value="'+item.questions[0].answer+'"]').check();
   await dialog.getByRole('button',{name:'Check gist'}).tap();
@@ -94,3 +96,4 @@ server.listen(0,'127.0.0.1',async()=>{
  }catch(error){console.error(error);process.exitCode=1;}
  finally{server.close();}
 });
+
