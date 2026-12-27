@@ -18,7 +18,8 @@
   const isLesson=l=>l.type==='outline'?json(l.key)===true:l.grade===7?!!json(l.key)?.done:json(l.key)===true;
   const rBest=r=>{const n=json('wep:reading:v1:'+r.id)?.best;return Number.isInteger(n)&&n>=0&&n<=5?n:null};
   const lBest=l=>Math.max(0,Math.min(3,Number(read('wep:listening:v1:'+l.id))||0));
-  const hasDraft=l=>l.draftKey&&(l.grade===7?!!read(l.draftKey)?.trim():!!json(l.draftKey)?.draft?.trim());
+  const nonempty=v=>typeof v==='string'&&v.trim().length>0;
+  const hasDraft=l=>l.draftKey&&nonempty(l.grade===7?read(l.draftKey):json(l.draftKey)?.draft);
   const counts=(g,b)=>{const filter=x=>(!g||x.grade===g)&&(!b||x.block===b),lessons=C.lessons.filter(filter),reading=C.reading.filter(filter),listening=C.listening.filter(filter);return {lessons,reading,listening,ld:lessons.filter(isLesson).length,rd:reading.filter(r=>rBest(r)!==null).length,ad:listening.filter(l=>lBest(l)===3).length};};
   const routes=[...C.lessons.map(l=>({grade:l.grade,block:l.block,href:l.href,title:l.title})),...C.reading.map(r=>({grade:r.grade,block:r.block,href:'reading-practice.html#'+r.id,title:r.title})),...C.listening.map(l=>({grade:l.grade,block:l.block,href:lUrl(l.grade,l.block),title:'Listening: '+l.title}))];
   const resumeKey='wep:v2:resume';
@@ -69,7 +70,7 @@
     const grid=el('div','v2-grade-grid');
     for(let g=1;g<=9;g++){const a=link(gradeCourse(g),'','v2-grade-card'),art=el('div','v2-grade-art art-'+(g<=3?1:g<=5?2:g<=7?3:4)),body=el('div','v2-grade-copy'),c=counts(g);art.setAttribute('aria-hidden','true');body.append(el('strong','','Grade '+g),el('span','',gradeNames[g]),el('small','',c.ld+' of '+c.lessons.length+' '+(g<=6?'outlines':'lessons')+' complete'));a.append(art,body);grid.append(a);}
     const library=el('div','v2-library-links');library.append(link('reading.html','Reading library · 105 activities →'),link('listening.html','Listening library · 70 activities →'),link('progress.html','My progress & parent report →'),link('https://riaanptrs.github.io/waldorf-math-pathway/#practice','Math pathway →'));
-    courses.append(heading,grid,library,details);
+    courses.append(heading,grid,library,el('p','source-note','Free supplementary practice · Portuguese support where needed · Optional guardian portfolio for supported activities.'),details);
     hero.after(courses);
     const jump=$('body > .wep-jump');if(jump)jump.hidden=true;
   }
@@ -171,7 +172,7 @@
           const controls=el('div','v2-library-links');controls.append(link(blockCourse(grade,b),'Course block'),link(rUrl(grade,b),'Reading'),link(lUrl(grade,b),'Listening'));d.append(controls);
           const ul=el('ul','v2-report-list');
           for(const l of s.lessons){const li=el('li');li.append(link(l.href,l.title),el('span','',(isLesson(l)?'Complete':'Not complete')+(hasDraft(l)?' · Draft saved':'')));ul.append(li);}
-          for(const r of s.reading){const li=el('li');li.append(link('reading-practice.html#'+r.id,r.title),el('span','',(rBest(r)!==null?'Reading best '+rBest(r)+'/5':'Reading not completed')+(json('wep:reading:v1:'+r.id)?.draft?.trim()?' · Draft saved':'')));ul.append(li);}
+          for(const r of s.reading){const li=el('li');li.append(link('reading-practice.html#'+r.id,r.title),el('span','',(rBest(r)!==null?'Reading best '+rBest(r)+'/5':'Reading not completed')+(nonempty(json('wep:reading:v1:'+r.id)?.draft)?' · Draft saved':'')));ul.append(li);}
           for(const l of s.listening){const li=el('li');li.append(link(lUrl(grade,b),l.title),el('span','',lBest(l)?'Listening best '+lBest(l)+'/3':'Listening not completed'));ul.append(li);}
           d.append(ul);group.append(d);
         }content.append(group);
@@ -188,5 +189,6 @@
   else if(page==='reading-practice.html'||page.includes('lesson'))lesson();
   refreshResume();addEventListener('pageshow',refreshResume);
   addEventListener('hashchange',()=>{nav();if(page==='reading-practice.html')remember(activityRoute());});
+  document.body.dataset.wepV2Ready='true';
   document.addEventListener('click',e=>{const t=e.target.closest?.('[data-listening-id]');if(t){const item=C.listening.find(l=>l.id===t.dataset.listeningId);if(item)remember({href:lUrl(item.grade,item.block),title:'Listening: '+item.title});}});
 })();
