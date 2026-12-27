@@ -14,7 +14,8 @@ Home
 │   ├── Lower Grade Lessons — Grades 1-6
 │   ├── Grade 6 — bridge
 │   ├── Grade 7 — active
-│   └── Grade 8 — active
+│   ├── Grade 8 — active
+│   └── Grade 9 — active
 ├── Writing Studio
 ├── My progress
 └── About
@@ -74,6 +75,10 @@ Unit 1 is the first build target. Grade 7 content remains modular: each unit can
 Grade 8 follows the same lesson pattern as Grade 7 with age-appropriate English language and literature themes: Identity & Individuality; Poetry & the Power of Language; Biography & Extraordinary Lives; Revolution & Social Change; Short Stories & Literature; Grammar & the Art of Expression; Drama & Shakespeare; Creative Writing Studio; Research & Independent Thought. The 54 lessons use a shared data-driven renderer, original short texts, source-labelled classic retellings, bilingual vocabulary, listening, objective practice, speaking and independent writing. Progress and drafts are local to the device (cloud sync is not enabled for these lessons).
 
 The detailed map lives at `content/grade-8/course-map.md`. The former mathematics-based plan has been preserved in the separate mathematics repository.
+
+## Grade 9 English course
+
+Grade 9 has 60 interactive lessons in ten units, with more complex reading, literary criticism, comparative and argumentative writing, media literacy, and academic research. The renderer follows the released Grade 8 lesson structure without changing the Grade 8 storage keys or interactive functionality. Each lesson offers a unique B2+/C1 critical-thinking challenge, four bilingual vocabulary terms, comprehension and grammar checks, speaking, writing and a short model; local progress is clearly identified. The detailed plan and source links are in `content/grade-9/course-map.md`.
 
 ## Lower grades overview
 

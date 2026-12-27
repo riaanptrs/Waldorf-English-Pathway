@@ -51,6 +51,10 @@ The nine-unit course moves from identity, poetry and biography to social change,
 
 See [Grade 8 course map](content/grade-8/course-map.md). For mathematics, use [Waldorf Math Pathway](https://riaanptrs.github.io/waldorf-math-pathway/#practice).
 
+## Grade 9: Finding Your Own Judgment
+
+The [Grade 9 English course](grade-9.html) offers 60 lessons across ten units: identity, polarities, Romantic poetry, novels and short stories, drama, advanced grammar, journalism and media literacy, argumentation, creative writing, and academic research. It progresses from B1+ towards B2, with optional B2+/C1 extension challenges. Each lesson includes Portuguese vocabulary support, reading/listening, interactive checks, speaking, writing, a model and reflection. Progress and drafts remain local to the browser. See [the full course map](content/grade-9/course-map.md).
+
 ## Repository structure
 
 ```
@@ -67,6 +71,7 @@ See [Grade 8 course map](content/grade-8/course-map.md). For mathematics, use [W
 ├── lower-lessons.html      # actual Grade 1-6 lower-grade lesson outlines
 ├── grade-7.html            # active Grade 7 course page
 ├── grade-8.html            # active Grade 8 course page
+├── grade-9.html            # active Grade 9 course page
 ├── lesson-look-closely.html # first interactive Grade 7 lesson
 ├── assets/                 # shared CSS and browser-based lesson interactions
 └── README.md
