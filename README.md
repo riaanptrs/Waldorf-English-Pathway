@@ -55,6 +55,10 @@ See [Grade 8 course map](content/grade-8/course-map.md). For mathematics, use [W
 
 The [Grade 9 English course](grade-9.html) offers 60 lessons across ten units: identity, polarities, Romantic poetry, novels and short stories, drama, advanced grammar, journalism and media literacy, argumentation, creative writing, and academic research. It progresses from B1+ towards B2, with optional B2+/C1 extension challenges. Each lesson includes Portuguese vocabulary support, reading/listening, interactive checks, speaking, writing, a model and reflection. Progress and drafts remain local to the browser. See [the full course map](content/grade-9/course-map.md).
 
+## Authentic listening library (Grades 1–9)
+
+[Listening Library](listening.html) offers 70 activities, two per existing teaching block. The same accessible overlay appears on each grade course map (and within Grade 8/9 lessons). Gist and detail checks use original questions, with official transcript/lyrics/text links revealed after both checks. Sources open in new tabs and are not copied or embedded. Best scores are local, separate from lesson progress. Grades 1–3 are adult-led; longer or higher-level recordings are marked. See [source audit](docs/listening-sources.md).
+
 ## Repository structure
 
 ```

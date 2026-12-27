@@ -129,3 +129,7 @@ When adding a grade:
 - Use public-domain poetry in full only where jurisdiction and source are verified.
 - Prefer short excerpts, paraphrases, original exercises, and attributed source links for copyrighted material.
 - Do not collect more student information than is needed for accounts and progress.
+
+## Listening practice across Grades 1–9
+
+Shared `assets/listening-data.js`, `assets/listening.js` and `assets/listening.css` support 70 source-linked activities in 35 blocks. `listening.html` is the complete library. Mounts use `data-listening-block="gN-bN"`; Grade 8/9 lesson pages also mount their current block. External media and official tapescripts remain with publishers. Progress key prefix: `wep:listening:v1:`. No server sync, no copied protected lyrics or transcripts.

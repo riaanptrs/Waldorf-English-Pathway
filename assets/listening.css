@@ -1,0 +1,47 @@
+/* Shared listening overlay — matches the existing cream and moss palette. */
+.wep-listen-block{margin:20px 0 4px;padding:17px 19px;border:1px solid var(--line);border-radius:14px;background:#fffdf7;min-width:0;max-width:100%}
+.wep-listen-block-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.wep-listen-block h4{font-size:17px;margin:0;color:var(--moss-dark);letter-spacing:-.01em}
+.wep-listen-block-progress,.wep-listen-score{font-size:12px;font-weight:600;color:var(--muted)}
+.wep-listen-row{display:flex;align-items:center;justify-content:space-between;gap:14px;border-top:1px solid var(--line);padding:12px 0}
+.wep-listen-info{min-width:0;display:grid;gap:4px;overflow-wrap:anywhere}
+.wep-listen-info strong{font-size:15px;line-height:1.35}
+.wep-listen-meta{font-size:13px!important;color:var(--muted);line-height:1.4}
+.wep-listen-row-actions{display:grid;justify-items:end;gap:5px;flex-shrink:0}
+.wep-listen-launch,.wep-listen-close{cursor:pointer;background:transparent;color:var(--moss-dark);font:700 13px var(--sans);border:1px solid var(--moss);border-radius:999px;padding:9px 13px}
+.wep-listen-launch:hover,.wep-listen-close:hover{background:#e4eee4}
+.wep-listen-dialog{border:1px solid var(--line);border-radius:22px;background:var(--paper);color:var(--ink);padding:0;width:min(760px,calc(100% - 24px));max-width:760px;max-height:calc(100% - 24px);overflow-y:auto;overscroll-behavior:contain;box-shadow:0 16px 80px #1d352b55}
+.wep-listen-dialog::backdrop{background:#182d24ad}
+.wep-listen-dialog-inner{padding:24px 30px 35px}
+.wep-listen-close{position:sticky;top:0;display:block;margin:0 0 12px auto;background:var(--paper);z-index:1}
+.wep-listen-title{font-family:var(--serif);font-size:clamp(26px,4vw,37px);line-height:1.17;margin-bottom:8px}
+.wep-listen-note,.wep-listen-vocab{font-size:15px}
+.wep-listen-vocab{padding:12px 15px;background:var(--cream);border-radius:10px;font-weight:600}
+.wep-listen-source{padding:16px;border-radius:12px;background:#e6eee4;line-height:1.48}
+.wep-listen-source p{margin:9px 0 0;font-size:13px}
+.wep-listen-muted{font-size:13px;color:var(--muted)}
+.wep-listen-stage{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.wep-listen-stage h3{font-size:21px;line-height:1.2}
+.wep-listen-stage p{font-size:15px}
+.wep-listen-question{min-width:0;border:0;padding:0;margin:18px 0}
+.wep-listen-question legend{font-weight:700;line-height:1.5;margin-bottom:8px}
+.wep-listen-option{display:flex;align-items:flex-start;gap:10px;background:#fffdf8;border:1px solid var(--line);padding:12px;margin:6px 0;border-radius:9px;cursor:pointer}
+.wep-listen-option input{accent-color:var(--moss-dark);margin-top:5px;flex:0 0 auto}
+.wep-listen-option:has(input:checked){border-color:var(--moss);background:#e8efe5}
+.wep-listen-feedback{min-height:0;margin:7px 0;font-size:14px;font-weight:600}
+.wep-listen-feedback:empty{display:none}
+.wep-listen-correct{color:#205c38}.wep-listen-incorrect{color:#963c25}
+.wep-listen-result{font-weight:700;color:var(--moss-dark)}
+.wep-listen-answers{margin:14px 0}.wep-listen-answers summary{cursor:pointer;font-weight:700}
+.wep-listen-post{background:var(--cream);border-radius:10px;padding:12px 16px}
+.wep-listen-external{overflow-wrap:anywhere;max-width:100%}
+.wep-listen-hub .grade-jump{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.wep-listen-hub .grade-jump a{border:1px solid var(--line);padding:7px 12px;border-radius:999px}
+.wep-listen-hub-grade{scroll-margin-top:20px;margin:42px 0}
+.wep-listen-hub-grade h2{font-family:var(--serif);font-size:32px;margin-bottom:15px}
+.wep-listen-hub-unit{margin:20px 0}
+.wep-listen-hub-unit h3{font-size:21px;margin-bottom:6px}
+.wep-listen-hub-grade .wep-listen-block{margin-top:8px}
+.wep-listen-lesson-mount{margin-top:25px}
+.wep-listen-dialog button:focus-visible,.wep-listen-dialog a:focus-visible,.wep-listen-launch:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:600px){.wep-listen-block{padding:13px}.wep-listen-row{align-items:flex-start;flex-direction:column;gap:8px}.wep-listen-row-actions{display:flex;justify-content:space-between;align-items:center;width:100%}.wep-listen-dialog-inner{padding:16px}.wep-listen-dialog{max-height:calc(100% - 12px);width:calc(100% - 12px);border-radius:15px}.wep-listen-option{font-size:15px}.wep-listen-close{top:0}.wep-listen-source .button{width:100%}}
