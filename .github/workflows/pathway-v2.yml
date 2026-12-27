@@ -1,0 +1,28 @@
+name: Pathway responsive and legacy progress regression
+on:
+  pull_request:
+    paths: ['*.html', 'assets/pathway-v2*', 'assets/grade-art.webp', 'scripts/*pathway*.cjs', '.github/workflows/pathway-v2.yml']
+  push:
+    branches: [main]
+    paths: ['*.html', 'assets/pathway-v2*', 'assets/grade-art.webp', 'scripts/*pathway*.cjs', '.github/workflows/pathway-v2.yml']
+permissions:
+  contents: read
+jobs:
+  responsive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        device: [desktop, android, iphone]
+    env:
+      PATHWAY_DEVICE: ${{ matrix.device }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/generate-pathway-catalog.cjs && git diff --exit-code assets/pathway-v2-data.js
+      - run: npm install --no-save --package-lock=false playwright@1.51.1
+      - run: npx playwright install --with-deps chromium webkit
+      - run: node scripts/test-pathway-v2.cjs
