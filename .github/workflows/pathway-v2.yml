@@ -1,10 +1,10 @@
 name: Pathway responsive and legacy progress regression
 on:
   pull_request:
-    paths: ['*.html', 'assets/pathway-v2*', 'assets/grade-art.webp', 'scripts/*pathway*.cjs', '.github/workflows/pathway-v2.yml']
+    paths: ['*.html', 'assets/pathway-v2*', 'assets/grade-art.webp', 'scripts/*pathway*.cjs', 'scripts/test-operational-logging.mjs', 'assets/operational-logging.js', 'assets/supabase-client.js', 'assets/portfolio.js', 'supabase/functions/operational-logs/**', '.github/workflows/pathway-v2.yml']
   push:
     branches: [main]
-    paths: ['*.html', 'assets/pathway-v2*', 'assets/grade-art.webp', 'scripts/*pathway*.cjs', '.github/workflows/pathway-v2.yml']
+    paths: ['*.html', 'assets/pathway-v2*', 'assets/grade-art.webp', 'scripts/*pathway*.cjs', 'scripts/test-operational-logging.mjs', 'assets/operational-logging.js', 'assets/supabase-client.js', 'assets/portfolio.js', 'supabase/functions/operational-logs/**', '.github/workflows/pathway-v2.yml']
 permissions:
   contents: read
 jobs:
@@ -22,6 +22,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: node --test scripts/test-operational-logging.mjs supabase/functions/operational-logs/sanitize.test.mjs
       - run: node scripts/generate-pathway-catalog.cjs && git diff --exit-code assets/pathway-v2-data.js
       - run: npm install --no-save --package-lock=false playwright@1.51.1
       - run: npx playwright install --with-deps chromium webkit

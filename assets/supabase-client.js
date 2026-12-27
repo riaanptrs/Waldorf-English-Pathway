@@ -10,6 +10,9 @@ export const SUPPORT_EMAIL = 'waldorfep@gmail.com';
 import { createOperationalLogging } from './operational-logging.js';
 const operationalLog = createOperationalLogging({url:SUPABASE_URL,key:SUPABASE_PUBLISHABLE_KEY});
 export const getSupportReference = operationalLog.getSupportReference;
+export const setDiagnosticsEnabled = operationalLog.setEnabled;
+export const isDiagnosticsEnabled = operationalLog.isEnabled;
+export const sendDiagnosticTest = () => operationalLog.emit('runtime','request_succeeded');
 
 export const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
   global: { fetch: operationalLog.fetch },
