@@ -52,6 +52,9 @@ async function run(label,engine,profile,base){
  }
  // Check wrong and unanswered states, return from publisher, retry persistence.
  const first=items[0];await page.goto(base+'reading-practice.html#'+first.id);
+ const sibling=items.find(i=>i.grade===first.grade&&i.block===first.block&&i.id!==first.id);
+ await page.locator('.wep-sibling-links a[href="reading-practice.html#'+sibling.id+'"]').tap();await page.waitForURL('**/reading-practice.html#'+sibling.id);assert.equal(await page.locator('h1').innerText(),sibling.title);
+ await page.locator('.wep-sibling-links a[href="reading-practice.html#'+first.id+'"]').tap();await page.waitForURL('**/reading-practice.html#'+first.id);
  await page.locator('[data-retry]').tap();await page.locator('[data-check-step]').click();
  assert.match(await page.locator('#reading-status').innerText(),/Choose an answer/);
  await page.locator('input[name="reading-q0"][value="'+((first.questions[0].answer+1)%3)+'"]').check();

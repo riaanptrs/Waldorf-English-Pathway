@@ -54,7 +54,7 @@ function practice(){
   if(step===4){
    const checked=item.questions.filter((q,i)=>state.checked[i]).length;
    const score=item.questions.filter((q,i)=>state.checked[i]&&state.answers[i]===q.answer).length;
-   content='<h2>Review &amp; create</h2><p class="wep-result" role="status">'+(checked===5?score+'/5 correct · '+(score===5?'Excellent work!':'Review any missed answers and try again.') :checked+'/5 checked · '+score+' correct. Complete missing steps to get your score.')+'</p><div class="wep-read-toolbar">'+item.questions.map((q,i)=>'<button type="button" data-review-step="'+(i===0?0:i<3?1:i===3?2:3)+'">'+esc(q.type)+' '+(state.checked[i]?(state.answers[i]===q.answer?'✓':'↻'):'○')+'</button>').join('')+'</div><p class="writing-prompt">'+esc(item.writing)+'</p><label for="reading-draft">'+(item.grade<=3?'Optional adult notes / oral response':'Your written response')+'</label><textarea maxlength="10000" id="reading-draft" placeholder="Write here, or use your main lesson book.">'+esc(state.draft)+'</textarea><p class="wep-draft-status" role="status" id="reading-draft-status">Writing is saved locally, not graded automatically.</p><button type="button" class="wep-secondary" data-retry>Try questions again</button>';
+   content='<h2>Review &amp; create</h2><p class="wep-result" role="status">'+(checked===5?score+'/5 correct · '+(score===5?'Excellent work!':'Review any missed answers and try again.') :checked+'/5 checked · '+score+' correct. Complete missing steps to get your score.')+'</p><div class="wep-read-toolbar">'+item.questions.map((q,i)=>'<button type="button" data-review-step="'+(i===0?0:i<3?1:i===3?2:3)+'">'+esc(q.type)+' '+(state.checked[i]?(state.answers[i]===q.answer?'✓':'↻'):'○')+'</button>').join('')+'</div><p class="writing-prompt">'+esc(item.writing)+'</p><label for="reading-draft">'+(item.grade<=3?'Optional adult notes / oral response':'Your written response')+'</label><textarea maxlength="10000" id="reading-draft" placeholder="Write here, or use your main lesson book.">'+esc(state.draft)+'</textarea><p class="wep-draft-status" role="status" id="reading-draft-status">Responses are saved locally, not graded automatically.</p><button type="button" class="wep-secondary" data-retry>Try questions again</button>';
   }
   return content;
  }
@@ -86,7 +86,7 @@ function practice(){
    persist();root.querySelector('#reading-status').textContent='Answers checked. Select Next to continue.';
   }
  });
- window.addEventListener('hashchange',renderItem);renderItem();
+ window.addEventListener('hashchange',()=>{renderItem();window.scrollTo({top:0,behavior:'instant'});root.querySelector('#reading-panel')?.focus({preventScroll:true});});renderItem();
 }
 gradeHub();practice();
 })();
