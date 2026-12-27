@@ -45,7 +45,7 @@ export function translateAuthError(error) {
   if (message.includes('invalid login credentials')) return 'E-mail ou senha incorretos.';
   if (message.includes('email not confirmed')) return 'Confirme seu e-mail antes de entrar.';
   if (message.includes('user already registered')) return 'Já existe uma conta com este e-mail.';
-  if (message.includes('password should be at least')) return 'A senha precisa ter pelo menos 8 caracteres.';
+  if (message.includes('password should be at least')) return 'A senha precisa ter pelo menos 12 caracteres.';
   if (message.includes('rate limit')) return 'Muitas tentativas em pouco tempo. Aguarde alguns minutos e tente novamente.';
   if (message.includes('email rate limit')) return 'O limite temporário de envio de e-mails foi atingido. Aguarde e tente novamente.';
   if (message.includes('network') || message.includes('fetch')) return 'Não foi possível conectar. Verifique sua internet e tente novamente.';
