@@ -2,8 +2,32 @@
 (function () {
   'use strict';
   const data = window.WEP_LISTENING;
-  if (!data) return;
+  if (!data) {
+    document.querySelectorAll('[data-listening-block],[data-listening-lesson-grade]').forEach(mount=>{
+      const message=document.createElement('p');
+      message.textContent='Listening activities could not load. Refresh this page or reopen the Listening Library.';
+      mount.append(message);
+    });
+    return;
+  }
   const keyPrefix = 'wep:listening:v1:';
+  const draftPrefix = 'wep:listening:draft:';
+  const resumeParam = 'listen';
+  function rememberDraft(id, draft) {
+    try { sessionStorage.setItem(draftPrefix+id, JSON.stringify(draft)); } catch {}
+  }
+  function readDraft(id) {
+    try { return JSON.parse(sessionStorage.getItem(draftPrefix+id)||'null'); }
+    catch { return null; }
+  }
+  function markForReturn(id) {
+    try { const url=new URL(location.href); url.searchParams.set(resumeParam,id);
+      history.replaceState(history.state,'',url.href); } catch {}
+  }
+  function clearReturnMarker() {
+    try { const url=new URL(location.href); if(!url.searchParams.has(resumeParam))return;
+      url.searchParams.delete(resumeParam); history.replaceState(history.state,'',url.href); } catch {}
+  }
   const itemMap = new Map(data.items.map(item => [item.id,item]));
   const make = (tag, className, text) => {
     const element = document.createElement(tag);
@@ -44,6 +68,8 @@
   const dialog=make('dialog','wep-listen-dialog');
   dialog.id='wep-listening-dialog';
   dialog.setAttribute('aria-labelledby','wep-listening-title');
+  dialog.setAttribute('role','dialog');
+  dialog.setAttribute('aria-modal','true');
   const shell=make('div','wep-listen-dialog-inner');
   const close=button('Close ×','wep-listen-close');
   close.setAttribute('aria-label','Close listening practice');
@@ -51,9 +77,21 @@
   const content=make('div','wep-listen-content');
   shell.append(close,heading,content); dialog.append(shell); document.body.append(dialog);
   let opener=null;
-  function closeDialog() { if (dialog.open) dialog.close(); }
+  const isOpen=()=>dialog.hasAttribute('open');
+  function afterClose() {
+    document.documentElement.classList.remove('wep-listen-open');
+    clearReturnMarker();
+    if(opener&&opener.isConnected)opener.focus();
+    opener=null;
+  }
+  function closeDialog() {
+    if(!isOpen())return;
+    if(typeof dialog.close==='function'&&!dialog.classList.contains('wep-listen-fallback')) dialog.close();
+    else {dialog.removeAttribute('open');afterClose();}
+  }
   close.addEventListener('click',closeDialog);
-  dialog.addEventListener('close',()=>{ if(opener&&opener.isConnected)opener.focus(); opener=null; });
+  dialog.addEventListener('close',afterClose);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&isOpen()&&dialog.classList.contains('wep-listen-fallback'))closeDialog();});
   dialog.addEventListener('click',e=>{ if(e.target===dialog)closeDialog(); });
   function buildQuestion(q,index) {
     const fs=make('fieldset','wep-listen-question');
@@ -67,8 +105,8 @@
     fs.append(feedback);
     return {fs,q,feedback, selected:()=>fs.querySelector('input:checked')};
   }
-  function openItem(item,trigger) {
-    if (!item||dialog.open) return;
+  function openItem(item,trigger,resume=false) {
+    if (!item||isOpen()) return;
     opener=trigger;
     heading.textContent=item.title;
     content.replaceChildren();
@@ -78,7 +116,10 @@
     const sourceBox=make('div','wep-listen-source');
     const source=ext(item.url,'Open original listening ↗'); source.className='button wep-listen-external';
     source.dataset.sourceLink=item.id;
-    sourceBox.append(source,make('p','',item.sourceNote),make('p','wep-listen-muted','Opens the publisher in a new tab. Return here to answer. External sites may show adverts, cookies or their own subtitles.'));
+    const sameTab=ext(item.url,'Open here instead (use Back to return)');
+    sameTab.removeAttribute('target');
+    sameTab.className='wep-listen-same-tab text-link';
+    sourceBox.append(source,sameTab,make('p','',item.sourceNote),make('p','wep-listen-muted','If a new tab does not open on your phone, use Open here instead, then tap your browser’s Back button. External sites may show adverts, cookies or their own subtitles.'));
     const form=make('form','wep-listen-form'); form.addEventListener('submit',e=>e.preventDefault());
     const first=make('section','wep-listen-stage');
     const firstTitle=make('h3','','1. First listening — gist');
@@ -97,10 +138,13 @@
     const result=make('p','wep-listen-result'); result.setAttribute('role','status');
     const tape=ext(item.transcriptUrl,'Open official tapescript / lyrics / poem text ↗');
     tape.dataset.transcriptLink=item.id;
+    const sameTabTape=ext(item.transcriptUrl,'Open text here instead (use Back to return)');
+    sameTabTape.removeAttribute('target');
+    sameTabTape.className='wep-listen-same-tab text-link';
     const answerKey=make('details','wep-listen-answers');
     const answers=make('ol'); item.questions.forEach(q=>answers.append(make('li','',q.choices[q.answer])));
     answerKey.append(make('summary','','Reveal answer key'),answers);
-    last.append(make('h3','','3. Review & respond'),result,tape,make('p','wep-listen-muted',item.sourceNote),answerKey,make('p','wep-listen-post',item.post));
+    last.append(make('h3','','3. Review & respond'),result,tape,sameTabTape,make('p','wep-listen-muted',item.sourceNote),answerKey,make('p','wep-listen-post',item.post));
     form.append(first,second,last);
     const attempted=[false,false,false];
     function check(indexes,status) {
@@ -136,10 +180,40 @@
       if(i===0){gistStatus.textContent='Check gist again to update your score.';}
       else {detailStatus.textContent='Check details again to update your score.';}
     }));
+    function saveDraftForReturn() {
+      rememberDraft(item.id,{selected:questions.map(q=>q.selected()?.value??null),attempted:[...attempted],scrollTop:dialog.scrollTop});
+      markForReturn(item.id);
+    }
+    sameTab.addEventListener('click',saveDraftForReturn);
+    sameTabTape.addEventListener('click',saveDraftForReturn);
+    source.addEventListener('click',saveDraftForReturn);
+    tape.addEventListener('click',saveDraftForReturn);
     content.append(meta,note,vocab,sourceBox,form);
-    dialog.showModal();
+    dialog.classList.remove('wep-listen-fallback');
+    try {
+      if(typeof dialog.showModal!=='function') throw new Error('Native dialog unavailable');
+      dialog.showModal();
+    } catch {
+      dialog.classList.add('wep-listen-fallback');
+      dialog.setAttribute('open','');
+    }
+    document.documentElement.classList.add('wep-listen-open');
     dialog.scrollTop=0;
-    close.focus();
+    close.focus({preventScroll:true});
+    if(resume){
+      const draft=readDraft(item.id);
+      if(draft&&Array.isArray(draft.selected)){
+        draft.selected.slice(0,3).forEach((value,i)=>{
+          if(value===null || !/^[0-2]$/.test(String(value)))return;
+          const input=questions[i].fs.querySelector('input[value="'+value+'"]');
+          if(input)input.checked=true;
+        });
+        if(draft.attempted?.[0]&&check([0],gistStatus)) second.hidden=false;
+        if(!second.hidden&&draft.attempted?.[1]&&draft.attempted?.[2])check([1,2],detailStatus);
+        finishIfReady();
+        dialog.scrollTop=Number(draft.scrollTop)||0;
+      }
+    }
   }
   function renderMount(mount,grade,block) {
     const items=data.items.filter(i=>i.grade===grade&&i.block===block);
@@ -176,4 +250,9 @@
     else if(match&&Number(match[1])===g)renderMount(mount,g,Number(match[2]));
   });
   refresh();
+  const resumeID=new URLSearchParams(location.search).get(resumeParam);
+  if(resumeID&&itemMap.has(resumeID)){
+    const trigger=document.querySelector('[data-listening-id="'+resumeID+'"]');
+    if(trigger)openItem(itemMap.get(resumeID),trigger,true);
+  }
 })();
