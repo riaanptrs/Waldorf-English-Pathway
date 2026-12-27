@@ -89,8 +89,8 @@ signupForm?.addEventListener('submit', async (event) => {
   const confirmation = String(data.get('password_confirmation'));
   const nickname = String(data.get('learner_nickname')).trim();
 
-  if (password.length < 8) {
-    setStatus(status, 'A senha precisa ter pelo menos 8 caracteres.', 'error');
+  if (password.length < 12) {
+    setStatus(status, 'A senha precisa ter pelo menos 12 caracteres.', 'error');
     return;
   }
   if (password !== confirmation) {
@@ -131,7 +131,7 @@ signupForm?.addEventListener('submit', async (event) => {
     signupForm.reset();
     setStatus(
       status,
-      'Conta criada. Enviamos um e-mail de confirmação. Abra a mensagem e clique no link para ativar o portfólio.',
+      'Se o cadastro puder ser concluído, enviaremos um e-mail de confirmação. Verifique sua caixa de entrada para ativar o portfólio.',
       'success',
     );
   } catch (error) {
@@ -153,7 +153,7 @@ recoveryForm?.addEventListener('submit', async (event) => {
       redirectTo: siteUrl('reset-password.html'),
     });
     if (error) throw error;
-    setStatus(status, 'Enviamos as instruções para redefinir a senha. Verifique também a pasta de spam.', 'success');
+    setStatus(status, 'Se houver uma conta com esse e-mail, enviaremos as instruções para redefinir a senha. Verifique também a pasta de spam.', 'success');
   } catch (error) {
     setStatus(status, translateAuthError(error), 'error');
   } finally {
