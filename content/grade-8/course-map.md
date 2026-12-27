@@ -1,182 +1,108 @@
----
-grade: 8
-course_title: "Grade 8: Form, Force & Clear Reasoning"
-learner_age: "13-14"
-language_level: "B1-B1+, with B2 stretch tasks"
-lesson_count: 53
-status: "planned"
-source_context: "Jamie York / Making Math Meaningful Grade 8 mathematics themes"
----
+# Grade 8 English: Finding Your Voice
 
-# Grade 8 Course Map
+Ages 13–14 · B1 through B2 · 54 lessons across nine units.
 
-## Course purpose
+Grade 8 focuses on English as an additional language: reading, listening, speaking, grammar, vocabulary, literature, writing and independent expression. It is Waldorf-inspired reinforcement, not an official complete curriculum. Mathematics is maintained separately in [Waldorf Math Pathway](https://riaanptrs.github.io/waldorf-math-pathway/#practice).
 
-A self-paced English reinforcement course for Brazilian learners aged about 13-14. It follows the same pattern as Grade 7: meaningful Waldorf classroom themes lead the work, and English practice helps learners read, explain, compare, argue, and write with increasing independence.
+Each lesson uses an original short reading or labelled original retelling, a bilingual glossary, listening (browser speech synthesis where supported), objective checks with feedback, speaking, independent writing, model answer and reflection. Draft and completion storage is local to the device. Open writing is self-assessed, not automatically graded. Full classic texts are linked where available.
 
-This Grade 8 plan uses Jamie York's Grade 8 mathematics themes as a major organising context. The learner practises English through number systems, algorithms, percent growth, dimensional analysis, proportions, mensuration, stereometry, loci, conic sections, and mathematical explanation. It is not a replacement for a mathematics course; it is English practice built around rich Grade 8 material.
+## Unit 1: Identity & Individuality
 
-Each lesson offers Guided, Core, and Stretch paths. The topic stays shared; the amount of language support changes.
+Write a personal narrative and express a considered opinion.
 
-## What Jamie York Teaches in Grade 8
+- g8-u1-l1 — Who Am I Becoming?
+- g8-u1-l2 — Portraits Beyond Appearance
+- g8-u1-l3 — A Voice of My Own
+- g8-u1-l4 — Choices and Consequences
+- g8-u1-l5 — Belonging and Difference
+- g8-u1-l6 — Writing Studio: Personal Narrative
 
-The Grade 8 math content named in Jamie York Press curriculum overviews includes:
+## Unit 2: Poetry & the Power of Language
 
-- number bases: ancient number systems, expanded decimal notation, scientific notation, binary, octal, hexadecimal, and arithmetic in different bases;
-- square root algorithm and Pythagorean Theorem calculations;
-- percents and growth: finding the base, increase/decrease, exponential growth, growth formula, and the rule of 72;
-- dimensional analysis: metric and U.S. conversions, rates, area and volume conversions, and density;
-- proportions and ratios, including word problems and rate problems;
-- algebra: laws of exponents, order of operations, evaluating expressions, distributive property, equations with fractions, and repeating decimals;
-- computer thinking: bits, bytes, ASCII, and algorithms written in English;
-- mensuration: area, volume, surface area, circle measures, solids, and dimensional reasoning;
-- stereometry: Platonic and Archimedean solids, nets, duality, orthogonal views, Euler's formula, and spatial imagination;
-- loci: circle, parallel-line, perpendicular-bisector, angle-bisector, parabola, ellipse, hyperbola, conic sections, Cassini curves, and curves in movement;
-- puzzle problems.
+Read poetry aloud, interpret imagery and create original verse.
 
-Sources used for planning: Jamie York Press, "A Grades 1-8 Math Curriculum Overview"; Jamie York Press, "Math Curriculum Overview - grades 6-8"; Jamie York Press, "8th Grade Stereometry and Loci Lesson Plans."
+- g8-u2-l1 — Images in Poetry
+- g8-u2-l2 — Simile and Metaphor
+- g8-u2-l3 — Rhythm, Repetition and Sound
+- g8-u2-l4 — A Poet's Point of View
+- g8-u2-l5 — Reading Between the Lines
+- g8-u2-l6 — Writing Studio: Poetry Portfolio
 
-## Unit 0 - Start Here
+## Unit 3: Biography & Extraordinary Lives
 
-**Outcome:** Learner profile, confidence check, and first short explanation.
+Write a coherent biographical profile with careful chronology.
 
-| Lesson | Title | Focus |
-|---|---|---|
-| 0.1 | Welcome to Grade 8 | How the course uses English to explain mathematical and scientific thinking |
-| 0.2 | Find Your Starting Point | Reading, vocabulary, explanation, and confidence check |
-| 0.3 | My Thinking Profile | Strengths, habits, and one personal learning goal |
+- g8-u3-l1 — A Life in Sequence
+- g8-u3-l2 — Past and Present: A Life's Work
+- g8-u3-l3 — An Obstacle and a Turning Point
+- g8-u3-l4 — Direct and Indirect Speech
+- g8-u3-l5 — Fact, Opinion and Biography
+- g8-u3-l6 — Writing Studio: Biographical Profile
 
-## Unit 1 - Numbers in Different Worlds
+## Unit 4: Revolution & Social Change
 
-**Outcome:** A clear illustrated explanation of one number system or algorithm.
+Develop a balanced argument about change, freedom and responsibility.
 
-| Lesson | Title | Focus |
-|---|---|---|
-| 1.1 | Why Do We Use Base Ten? | Place value, expanded notation, and comparison language |
-| 1.2 | Ancient Number Systems | Read and compare Roman, Egyptian, Mayan, or other number systems |
-| 1.3 | Binary Thinking | Bits, bytes, simple binary numbers, and everyday digital vocabulary |
-| 1.4 | Hexadecimal and Codes | Hexadecimal, colour codes, ASCII, and careful decoding |
-| 1.5 | The Square Root Algorithm | Sequence words, commands, and explaining a multi-step process |
-| 1.6 | Writing Studio: Number System Guide | Draft, revise, illustrate, and explain for a younger learner |
+- g8-u4-l1 — Life During the Industrial Revolution
+- g8-u4-l2 — Causes and Consequences
+- g8-u4-l3 — Freedom and Responsibility
+- g8-u4-l4 — Persuasive Language
+- g8-u4-l5 — A Fair Debate
+- g8-u4-l6 — Writing Studio: Opinion Essay
 
-## Unit 2 - Growth, Percent & Real-World Change
+## Unit 5: Short Stories & Literature
 
-**Outcome:** A supported factual paragraph explaining a real increase, decrease, or growth situation.
+Interpret plot, character, conflict, setting and theme.
 
-| Lesson | Title | Focus |
-|---|---|---|
-| 2.1 | Find the Base | Percent language: part, whole, base, rate, result |
-| 2.2 | Increase and Decrease | More than, less than, rose by, fell by, changed from...to |
-| 2.3 | Growth Over Time | Repeated growth, simple exponential patterns, and cautious claims |
-| 2.4 | The Rule of 72 | Explain a rule, its usefulness, and its limits |
-| 2.5 | Graphs that Tell the Truth | Read graphs carefully; avoid exaggeration |
-| 2.6 | Writing Studio: Growth Explanation | Explain a growth example using numbers and words responsibly |
+- g8-u5-l1 — A Journey Begins
+- g8-u5-l2 — Setting Creates Atmosphere
+- g8-u5-l3 — Character and Conflict
+- g8-u5-l4 — Themes of Transformation
+- g8-u5-l5 — Inference and Evidence
+- g8-u5-l6 — Writing Studio: Literary Response
 
-## Unit 3 - Ratios, Rates & Proportions
+## Unit 6: Grammar & the Art of Expression
 
-**Outcome:** A short problem-solving report that shows the reasoning, not only the answer.
+Use complex grammar to express precise meanings in context.
 
-| Lesson | Title | Focus |
-|---|---|---|
-| 3.1 | Ratio as Comparison | The language of for every, to, compared with, and equivalent |
-| 3.2 | Proportion Problems | Set up and explain proportional relationships |
-| 3.3 | Rates in Daily Life | Speed, price, fuel use, density, and per-language |
-| 3.4 | Direct or Inverse? | Describe how one quantity changes when another changes |
-| 3.5 | From Calculation to Explanation | Turn working into complete English sentences |
-| 3.6 | Writing Studio: Problem-Solving Report | Present a problem, method, answer, and reasonableness check |
+- g8-u6-l1 — Complex Sentences
+- g8-u6-l2 — Narrative Tenses
+- g8-u6-l3 — Present Perfect and Experience
+- g8-u6-l4 — Conditionals and Possibility
+- g8-u6-l5 — Passive Voice
+- g8-u6-l6 — Cohesion and Editing
 
-## Unit 4 - Measurement, Units & Dimensional Analysis
+## Unit 7: Drama & Shakespeare
 
-**Outcome:** A practical conversion guide or mini-report using precise unit language.
+Read drama, explore subtext and create a short scene.
 
-| Lesson | Title | Focus |
-|---|---|---|
-| 4.1 | Units Matter | Length, mass, volume, area, time, speed, and density vocabulary |
-| 4.2 | Metric and U.S. Systems | Compare systems without confusion or false precision |
-| 4.3 | Convert Step by Step | Dimensional-analysis sentence frames and cancellation language |
-| 4.4 | Area and Volume Conversions | Why square and cubic units behave differently |
-| 4.5 | Density and Rates | Explain compound units with examples |
-| 4.6 | Writing Studio: Conversion Guide | Make a clear guide for a real classroom, kitchen, craft, or travel context |
+- g8-u7-l1 — Entering the Theatre
+- g8-u7-l2 — The Tempest: Power and Forgiveness
+- g8-u7-l3 — Dialogue and Subtext
+- g8-u7-l4 — Speaking with Intention
+- g8-u7-l5 — Reporting a Conversation
+- g8-u7-l6 — Writing Studio: A Dramatic Scene
 
-## Unit 5 - Algebra as Clear Structure
+## Unit 8: Creative Writing Studio
 
-**Outcome:** A set of worked examples with explanations of the rules used.
+Plan, draft, revise and edit a complete short story.
 
-| Lesson | Title | Focus |
-|---|---|---|
-| 5.1 | Order of Operations | First, next, before, after, unless, because |
-| 5.2 | The Distributive Property | Expand, factor, group, and explain the reason |
-| 5.3 | Laws of Exponents | Product, quotient, power, zero exponent, and negative exponent language |
-| 5.4 | Equations with Fractions | Keep the balance; describe each legal move |
-| 5.5 | Strange Solutions | Check answers and notice when a result does not fit |
-| 5.6 | Repeating Decimals to Fractions | Write a careful algorithm in English |
+- g8-u8-l1 — From Idea to Story
+- g8-u8-l2 — Building Believable Characters
+- g8-u8-l3 — Plot and Turning Points
+- g8-u8-l4 — Suspense and Pace
+- g8-u8-l5 — Revising for Style
+- g8-u8-l6 — Writing Studio: Complete Short Story
 
-## Unit 6 - Mensuration: Area, Volume & Surface
+## Unit 9: Research & Independent Thought
 
-**Outcome:** A visual math explanation connecting formula, diagram, and written reasoning.
+Evaluate sources and present evidence in a final portfolio.
 
-| Lesson | Title | Focus |
-|---|---|---|
-| 6.1 | Area Revisited | Triangle, trapezoid, circle, and parts of circles |
-| 6.2 | The Pythagorean Theorem in Use | Calculations, missing sides, and real measurement |
-| 6.3 | Surface Area | Nets, faces, labels, and total surface |
-| 6.4 | Volume of Solids | Prism, pyramid, cylinder, cone, sphere, tetrahedron, and octahedron |
-| 6.5 | Formula Stories | Explain where a formula comes from, not only how to use it |
-| 6.6 | Writing Studio: Formula Page | Create a main-lesson-style page with diagram, example, and explanation |
+- g8-u9-l1 — Asking a Research Question
+- g8-u9-l2 — Evaluating a Source
+- g8-u9-l3 — Summarising and Paraphrasing
+- g8-u9-l4 — Evidence and Paragraph Structure
+- g8-u9-l5 — Presenting an Idea
+- g8-u9-l6 — Final Portfolio and Reflection
 
-## Unit 7 - Stereometry & Loci
-
-**Outcome:** A descriptive and analytical portfolio piece about a solid or curve.
-
-| Lesson | Title | Focus |
-|---|---|---|
-| 7.1 | Solids You Can Imagine | Polyhedron, face, edge, vertex, net, prism, pyramid, and dual |
-| 7.2 | Platonic Solids | Describe structure, symmetry, and transformation |
-| 7.3 | Archimedean Solids | Compare solids and explain what changes |
-| 7.4 | Orthogonal Views | Front, side, top, hidden, visible, parallel, perpendicular |
-| 7.5 | Loci: Points in Motion | A curve as a set of points following a rule |
-| 7.6 | Conic Sections | Parabola, ellipse, hyperbola, focus, directrix, and everyday examples |
-| 7.7 | Cassini Curves and Movement | Describe changing curves with careful observation language |
-| 7.8 | Writing Studio: Shape or Curve Study | Create an illustrated description, explanation, and reflection |
-
-## Unit 8 - Clear Reasoning, Research & Portfolio
-
-**Outcome:** A final portfolio with one mathematical explanation, one factual comparison, one problem-solving report, and one reflection.
-
-| Lesson | Title | Focus |
-|---|---|---|
-| 8.1 | Claim, Evidence, Reasoning | Make a claim and support it with a diagram, calculation, or source |
-| 8.2 | Compare Two Methods | Explain advantages, limits, and when each method helps |
-| 8.3 | Write an Algorithm in English | Precise commands, conditions, loops, and checking |
-| 8.4 | Mini Research Project | Research a mathematician, mathematical idea, solid, curve, or code system |
-| 8.5 | From Notes to Presentation | Organise slides, poster, main lesson page, or spoken script |
-| 8.6 | Final Portfolio Reflection | Choose strongest work, name growth, and set a Grade 9 goal |
-
-### Unit 8 support model
-
-- **Guided / B1:** bilingual glossary, shorter texts, sentence frames, diagrams, and 100-150 word writing tasks.
-- **Core / secure B1-B1+:** connected paragraphs, worked examples, source notes, and 150-220 word writing tasks.
-- **Stretch / B1+-B2:** compare methods, qualify claims, explain limitations, and write 220-350 words with more independence.
-
-The routes are optional support, not labels for the learner. Every learner works with the same intellectually meaningful subject.
-
-## Assessment and progress
-
-Progress is demonstrated through work, revision, and explanation:
-
-- completion of practices and reflections;
-- vocabulary and sentence-building practice;
-- clear worked examples;
-- unit portfolio pieces;
-- mathematical explanations with diagrams;
-- final research or presentation piece;
-- learner self-assessment.
-
-The site should save completion state and drafts per lesson. It should not automatically score open mathematical writing or creative explanation as right or wrong.
-
-## Content and copyright notes
-
-- Jamie York's curriculum topics are used as planning inspiration and attribution context. Lesson explanations, exercises, model answers, diagrams, and EFL scaffolding should be original.
-- Do not reproduce workbook pages, paid book content, or copyrighted lesson-plan text.
-- Use public source links only for attribution and teacher planning. Learner-facing pages should paraphrase and teach original examples.
-- Mathematical images, nets, graphs, and diagrams should be created for this course or drawn from openly licensed sources with attribution.
+The lesson data lives in `assets/grade8-data.js`, with the shared renderer in `assets/grade8.js`. All 54 lesson links are available from `grade-8.html`.
