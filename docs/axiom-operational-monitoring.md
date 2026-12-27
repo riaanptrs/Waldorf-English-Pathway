@@ -1,0 +1,20 @@
+# Operational monitoring (Axiom Personal)
+
+Status: prepared; requires separate ingest-only API token and dataset before external delivery. No paid log drain or paid plan is required within free quotas. Keep existing native Supabase logs and audit/diagnostic tools. Do not deploy paid services, publish an Android release, or activate external logging without validation.
+
+1. Create Axiom dataset `waldorf-english` in a Personal organization. Create an API token with only ingest permission on that dataset. Verify retention, regional processing and privacy notice; keep separate tokens for each project.
+2. In the corresponding Supabase project's Edge Function Secrets, set `AXIOM_TOKEN` to that token; set `AXIOM_INGEST_HOST` to the chosen documented HTTPS region base if not using api.axiom.co. Never place tokens in Git, the app or the browser. Do not enable a paid Supabase log drain. Remove the token to disable forwarding immediately.
+3. Apply the included SQL migration and deploy `operational-logs` (custom JWT verification calls Auth getUser endpoint for every request; gateway legacy JWT check is disabled to support new keys). Verify with test sessions before merging/releasing client changes.
+4. Run `node --test supabase/functions/operational-logs/sanitize.test.mjs`. Confirm malformed entries, unverified users and quotas reject. Verify test event arrival in Axiom; ensure no raw URLs, tokens, emails, IDs, content, drafts, health/diet details, receipt contents, stack traces or free-form messages appear. Check the correct dataset and no cross-project delivery. Recheck the existing app test suite and release process before rollout.
+
+The endpoint accepts 1–5 sanitized events per request, max 4 KiB body; service-role-only DB quotas are 40 events/account/day and 1,000/project/day. Clients send best effort, do not retry while rate-limited, and only send authenticated technical diagnostics. Logged events are client-reported, not authoritative audit records. Support references are random run identifiers, not the student/user ID. Anonymous or pre-auth failures remain in native Supabase Auth logs; browser third-party media failures are limited by cross-origin restrictions. No session replay, tracking location or raw content. Storage/processing terms and applicable notices must be reviewed before enabling the token.
+
+Axiom query example (select dataset in UI):
+```apl
+['waldorf-english']
+| where kind in ('exception', 'warning', 'request_failed')
+| sort by _time desc
+| take 100
+```
+
+Local lesson progress and guardian audit data are unchanged. The integration only detects failures in eligible signed-in browser sessions; it does not implement cloud synchronization for lessons.

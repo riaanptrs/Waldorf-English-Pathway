@@ -1,0 +1,5 @@
+[functions.operational-logs]
+enabled = true
+# The handler validates user JWTs with the Auth API before reserving quota or forwarding.
+verify_jwt = false
+entrypoint = "./functions/operational-logs/index.ts"

@@ -7,13 +7,20 @@ export const PRIVACY_VERSION = '2026-08-05';
 export const TERMS_VERSION = '2026-08-05';
 export const SUPPORT_EMAIL = 'waldorfep@gmail.com';
 
+import { createOperationalLogging } from './operational-logging.js';
+const operationalLog = createOperationalLogging({url:SUPABASE_URL,key:SUPABASE_PUBLISHABLE_KEY});
+export const getSupportReference = operationalLog.getSupportReference;
+
 export const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY, {
+  global: { fetch: operationalLog.fetch },
   auth: {
     persistSession: true,
     autoRefreshToken: true,
     detectSessionInUrl: true,
   },
 });
+
+supabase.auth.onAuthStateChange((_event,session)=>operationalLog.setSession(session));
 
 export function siteUrl(path = '') {
   return new URL(path, SITE_ROOT).toString();
