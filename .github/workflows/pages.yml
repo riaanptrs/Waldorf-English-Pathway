@@ -21,12 +21,27 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout website
+        uses: actions/checkout@v4
+      - name: Prepare public website
+        run: |
+          mkdir -p _site
+          cp *.html _site/
+          cp -R assets content _site/
+          touch _site/.nojekyll
+          test -s _site/index.html
+          test -s _site/grade-8.html
+          test -s _site/grade-9.html
+          test -s _site/portfolio.html
+          test -s _site/privacy.html
+          test -s _site/assets/operational-logging.js
+          du -sh _site
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
