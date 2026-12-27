@@ -22,8 +22,8 @@ form?.addEventListener('submit', async (event) => {
   const password = String(data.get('password'));
   const confirmation = String(data.get('password_confirmation'));
 
-  if (password.length < 8) {
-    setStatus('A senha precisa ter pelo menos 8 caracteres.', 'error');
+  if (password.length < 12) {
+    setStatus('A senha precisa ter pelo menos 12 caracteres.', 'error');
     return;
   }
   if (password !== confirmation) {
