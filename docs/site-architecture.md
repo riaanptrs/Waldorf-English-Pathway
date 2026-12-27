@@ -14,7 +14,7 @@ Home
 │   ├── Lower Grade Lessons — Grades 1-6
 │   ├── Grade 6 — bridge
 │   ├── Grade 7 — active
-│   └── Grade 8 — planned
+│   └── Grade 8 — active
 ├── Writing Studio
 ├── My progress
 └── About
@@ -69,23 +69,11 @@ Lesson sections:
 
 Unit 1 is the first build target. Grade 7 content remains modular: each unit can be released as it is completed without changing the structure for future grades.
 
-## Grade 8 planned outline
+## Grade 8 English course
 
-Grade 8 follows the same lesson pattern as Grade 7, but uses Jamie York's Grade 8 mathematics themes as the main content context for English practice:
+Grade 8 follows the same lesson pattern as Grade 7 with age-appropriate English language and literature themes: Identity & Individuality; Poetry & the Power of Language; Biography & Extraordinary Lives; Revolution & Social Change; Short Stories & Literature; Grammar & the Art of Expression; Drama & Shakespeare; Creative Writing Studio; Research & Independent Thought. The 54 lessons use a shared data-driven renderer, original short texts, source-labelled classic retellings, bilingual vocabulary, listening, objective practice, speaking and independent writing. Progress and drafts are local to the device (cloud sync is not enabled for these lessons).
 
-| Unit | Working title | Main outcome |
-|---|---|---|
-| 0 | Start Here | learner profile and first short explanation |
-| 1 | Numbers in Different Worlds | illustrated explanation of a number system or algorithm |
-| 2 | Growth, Percent & Real-World Change | factual paragraph explaining increase, decrease, or growth |
-| 3 | Ratios, Rates & Proportions | problem-solving report that shows reasoning |
-| 4 | Measurement, Units & Dimensional Analysis | practical conversion guide or mini-report |
-| 5 | Algebra as Clear Structure | worked examples with explanations |
-| 6 | Mensuration: Area, Volume & Surface | visual math explanation connecting formula, diagram, and reasoning |
-| 7 | Stereometry & Loci | descriptive and analytical portfolio piece about a solid or curve |
-| 8 | Clear Reasoning, Research & Portfolio | final mathematical explanation, comparison, report, and reflection |
-
-The detailed map lives at `content/grade-8/course-map.md`. Public navigation should continue to present Grade 8 as planned until at least the introduction and first unit are usable.
+The detailed map lives at `content/grade-8/course-map.md`. The former mathematics-based plan has been preserved in the separate mathematics repository.
 
 ## Lower grades overview
 
