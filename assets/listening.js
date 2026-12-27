@@ -79,6 +79,7 @@
   let opener=null;
   const isOpen=()=>dialog.hasAttribute('open');
   function afterClose() {
+    if(isOpen())return;
     document.documentElement.classList.remove('wep-listen-open');
     clearReturnMarker();
     if(opener&&opener.isConnected)opener.focus();
@@ -86,7 +87,7 @@
   }
   function closeDialog() {
     if(!isOpen())return;
-    if(typeof dialog.close==='function'&&!dialog.classList.contains('wep-listen-fallback')) dialog.close();
+    if(typeof dialog.close==='function'&&!dialog.classList.contains('wep-listen-fallback')) {dialog.close();afterClose();}
     else {dialog.removeAttribute('open');afterClose();}
   }
   close.addEventListener('click',closeDialog);
