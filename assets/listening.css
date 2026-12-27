@@ -45,3 +45,28 @@
 .wep-listen-lesson-mount{margin-top:25px}
 .wep-listen-dialog button:focus-visible,.wep-listen-dialog a:focus-visible,.wep-listen-launch:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 @media(max-width:600px){.wep-listen-block{padding:13px}.wep-listen-row{align-items:flex-start;flex-direction:column;gap:8px}.wep-listen-row-actions{display:flex;justify-content:space-between;align-items:center;width:100%}.wep-listen-dialog-inner{padding:16px}.wep-listen-dialog{max-height:calc(100% - 12px);width:calc(100% - 12px);border-radius:15px}.wep-listen-option{font-size:15px}.wep-listen-close{top:0}.wep-listen-source .button{width:100%}}
+
+/* Keep touch targets reachable in portrait, landscape and in-app browsers. */
+html.wep-listen-open{overflow:hidden;overscroll-behavior:none}
+.wep-listen-dialog:not([open]){display:none}
+.wep-listen-dialog[open]{position:fixed;inset:0;margin:auto;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch}
+.wep-listen-dialog.wep-listen-fallback[open]{z-index:2147483647;box-shadow:0 0 0 100vmax #182d24ad}
+.wep-listen-stage[hidden]{display:none!important}
+.wep-listen-same-tab{display:block;padding:12px 0;color:var(--moss-dark);text-decoration:underline;overflow-wrap:anywhere;min-height:44px}
+.wep-listen-launch,.wep-listen-close,.wep-listen-dialog .button,.wep-listen-option{min-height:44px}
+.wep-listen-source .button{white-space:normal;text-align:center;line-height:1.4}
+.wep-listen-option span{min-width:0;overflow-wrap:anywhere}
+.wep-listen-block,.wep-listen-dialog-inner,.wep-listen-question{min-width:0;overflow-wrap:anywhere}
+@media(max-width:760px),(max-height:500px){
+ .wep-listen-dialog[open]{width:100%;max-width:none;height:100%;height:100dvh;max-height:none;min-height:0;margin:0;border:0;border-radius:0;padding:0}
+ .wep-listen-dialog-inner{padding:16px; padding-top:max(16px,env(safe-area-inset-top));padding-bottom:max(28px,env(safe-area-inset-bottom))}
+ .wep-listen-close{top:0;min-width:92px;box-shadow:0 2px 8px #304d3d22}
+ .wep-listen-launch,.wep-listen-dialog .button{font-size:16px}
+ .wep-listen-option{font-size:16px}
+ .wep-listen-dialog .button{width:100%}
+ .wep-listen-row-actions{flex-wrap:wrap}
+}
+@media(max-width:760px){
+ .listening-header+main .unit{grid-template-columns:minmax(0,1fr);gap:8px}
+ .listening-header+main .unit>div{min-width:0}
+}
