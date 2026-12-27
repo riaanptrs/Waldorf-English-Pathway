@@ -1,0 +1,56 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createOperationalLogging} from '../assets/operational-logging.js';
+
+test('diagnostics require an explicit guardian session opt-in, keep the reference on reload and clear on switch/opt-out', async () => {
+  const calls = [];
+  const sessionMap = new Map();
+  Object.defineProperty(globalThis, 'sessionStorage', {configurable:true,value:{getItem:k=>sessionMap.get(k)||null,setItem:(k,v)=>sessionMap.set(k,v),removeItem:k=>sessionMap.delete(k)}});
+  Object.defineProperty(globalThis,'location',{configurable:true,value:{pathname:'/Waldorf-English-Pathway/grade-8-lesson.html'}});
+  globalThis.fetch = async (url, init) => {
+    calls.push({url, init});
+    return new Response('{}', {status: url.includes('/functions/') ? 200 : 500});
+  };
+  const url='https://example.test', session={user:{id:'guardian-test-1'},access_token:'example-secret'};
+  const create=()=>createOperationalLogging({url,key:'public-test-key'});
+  const logging=create();
+  assert.equal(await logging.emit('runtime','exception'),false);
+  logging.setSession(session);
+  assert.equal(await logging.emit('runtime','exception'),false);
+  assert.equal(calls.length,0);
+  assert.equal(logging.setEnabled(true),true);
+  const ref=logging.getSupportReference();
+  assert.match(ref,/^[a-f0-9]{12}$/);
+  assert.equal(await logging.emit('runtime','request_succeeded'),true);
+  const payload=JSON.parse(calls[0].init.body);
+  assert.equal(payload.events[0].support_ref,ref);
+  assert.equal(payload.events[0].grade,8);
+  assert.ok(!JSON.stringify(payload).includes('guardian-test-1'));
+  assert.ok(!JSON.stringify(payload).includes('example-secret'));
+  const restored=create();
+  restored.setSession(session);
+  assert.equal(restored.isEnabled(),true);
+  assert.equal(restored.getSupportReference(),ref);
+  restored.setSession({user:{id:'guardian-test-2'},access_token:'new-token'});
+  assert.equal(restored.isEnabled(),false);
+  assert.equal(restored.getSupportReference(),null);
+  assert.equal(await restored.emit('runtime','exception'),false);
+  assert.equal(restored.setEnabled(true),true);
+  assert.notEqual(restored.getSupportReference(),ref);
+  assert.equal(restored.setEnabled(false),false);
+  assert.equal(await restored.emit('runtime','exception'),false);
+  restored.setSession(null);
+  assert.equal(restored.setEnabled(true),false);
+  assert.equal(sessionMap.size,0);
+  assert.equal(calls.length,1);
+});
+test('failure in the diagnostic endpoint never breaks application requests',async()=>{
+  globalThis.fetch=async (url,init)=>new Response('{}',{status:url.includes('/functions/')?429:500});
+  const logging=createOperationalLogging({url:'https://example.test',key:'test'});
+  logging.setSession({user:{id:'guardian-test'},access_token:'test-token'});
+  logging.setEnabled(true);
+  const r=await logging.fetch('https://example.test/rest/v1/learners?secret=private');
+  assert.equal(r.status,500);
+  await new Promise(resolve=>setImmediate(resolve));
+  assert.equal(await logging.emit('runtime','exception'),false);
+});

@@ -3,6 +3,9 @@
   'use strict';
   const C=window.WEP_PATHWAY, main=document.querySelector('main');
   if(!C||!main)return;
+  // Signed-in guardian diagnostics are optional. Pages without the account shell
+  // load the same client only while an opt-in exists in this tab.
+  try { if(sessionStorage.getItem('wep:diagnostics:v1')) import('./supabase-client.js').catch(()=>{}); } catch {}
   const page=location.pathname.split('/').pop()||'index.html';
   const $=(q,p=document)=>p.querySelector(q), $$=(q,p=document)=>Array.from(p.querySelectorAll(q));
   const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;};

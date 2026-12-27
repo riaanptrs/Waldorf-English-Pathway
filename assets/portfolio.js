@@ -4,6 +4,10 @@ import {
   siteUrl,
   supabase,
   translateAuthError,
+  getSupportReference,
+  setDiagnosticsEnabled,
+  isDiagnosticsEnabled,
+  sendDiagnosticTest,
 } from './supabase-client.js';
 
 const pageStatus = document.querySelector('#portfolio-status');
@@ -189,6 +193,34 @@ document.querySelector('#sign-out')?.addEventListener('click', async () => {
   window.location.assign(siteUrl('auth.html'));
 });
 
+function initialiseDiagnostics() {
+  const card = document.querySelector('#support-diagnostics');
+  const toggle = document.querySelector('#diagnostics-enabled');
+  const reference = document.querySelector('#diagnostic-ref');
+  const test = document.querySelector('#diagnostics-test');
+  const status = document.querySelector('#diagnostics-status');
+  if (!card || !toggle || !reference || !test || !status) return;
+  function refresh() {
+    toggle.checked = isDiagnosticsEnabled();
+    test.disabled = !toggle.checked;
+    reference.textContent = getSupportReference() || '—';
+  }
+  refresh();
+  card.hidden = false;
+  toggle.addEventListener('change', () => {
+    setDiagnosticsEnabled(toggle.checked);
+    refresh();
+    status.textContent = toggle.checked ? 'Diagnóstico ativado. Compartilhe somente a referência com o suporte.' : 'Diagnóstico desativado.';
+  });
+  test.addEventListener('click', async () => {
+    test.disabled = true;
+    status.textContent = 'Enviando teste…';
+    const ok = await sendDiagnosticTest();
+    status.textContent = isDiagnosticsEnabled() ? (ok ? 'Teste recebido pelo serviço de diagnóstico.' : 'Não foi possível enviar o teste. Tente novamente mais tarde.') : 'Diagnóstico desativado.';
+    refresh();
+  });
+}
+
 async function initialise() {
   setStatus('Verificando a conta…');
   const { data: { user }, error } = await supabase.auth.getUser();
@@ -198,6 +230,7 @@ async function initialise() {
   }
 
   currentUser = user;
+  initialiseDiagnostics();
   document.querySelector('#guardian-email').textContent = user.email || '';
   learners = await ensureGuardianSetup(user);
 
